@@ -1,0 +1,9 @@
+// ds-page-plan: docs/plans/pages/AtelierHotels.md de49ac0d1fac5d2a02052e8116536e8b162191898acb6cc7495179526dec85e6
+import { Link } from "@/components/Link";
+import { Text } from "@/components/Text";
+import "./ListingDetailPage.css";
+
+export default function ListingDetailPage() {
+
+  return (<main className="page-ListingDetail"><section className="page-ListingDetail__navigation" data-section="navigation"><Link key="brand-link" variant={"subtle"} size={"small"} href={"/"}>{"ATELIER HOTELS"}</Link></section><section className="page-ListingDetail__hero" data-section="hero"><Text key="listing-title" as={"h1"} variant={"title"}>{"Al-Bahr Desert Oasis & Pool Suites"}</Text><Text key="listing-location" as={"p"} variant={"body"}>{"Sahl Hasheesh, Red Sea · Egypt"}</Text></section><section className="page-ListingDetail__overview" data-section="overview"><Text key="overview-heading" as={"h2"} variant={"title"}>{"A modernist desert sanctuary by the sea."}</Text><Text key="overview-description" as={"p"} variant={"body"}>{"Set along Sahl Hasheesh, sunlit arches, palm-fringed pools, and open-air living create an effortless coastal retreat."}</Text></section></main>);
+}

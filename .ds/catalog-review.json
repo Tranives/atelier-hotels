@@ -1,0 +1,1881 @@
+{
+  "schemaVersion": 1,
+  "components": {
+    "Card": {
+      "reviewVersion": 2,
+      "reviewer": "pnpm ds:review Link",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/Ynmq1VOvQbzdeHBGMW0btS/Airbnb-UI-Kit--Community-?node-id=238-2420&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "default",
+            "showSuperhostBadge": false,
+            "showCloseButton": false,
+            "hasDiscount": false,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": false
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "discount",
+            "showSuperhostBadge": true,
+            "showCloseButton": false,
+            "hasDiscount": true,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": false
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "map",
+            "showSuperhostBadge": false,
+            "showCloseButton": true,
+            "hasDiscount": false,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": false
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "sleep",
+            "showSuperhostBadge": false,
+            "showCloseButton": false,
+            "hasDiscount": false,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": false
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "reservation",
+            "showSuperhostBadge": false,
+            "showCloseButton": false,
+            "hasDiscount": true,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": true
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "reservation-confirmation",
+            "showSuperhostBadge": false,
+            "showCloseButton": false,
+            "hasDiscount": false,
+            "superhost": true,
+            "aircover": true,
+            "showReserveButton": false
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: DefaultCard, DiscountCard, MapCard, SleepCard, ReservationCard, ReservationConfirmationCard, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, keyboard:true; ",
+      "reviewedAt": "2026-11-26T13:08:50.646Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "DefaultCard",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "variant": "default",
+            "showSuperhostBadge": false,
+            "showCloseButton": false,
+            "hasDiscount": false,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": false
+          }
+        },
+        {
+          "story": "DiscountCard",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "variant": "discount",
+            "showSuperhostBadge": true,
+            "showCloseButton": false,
+            "hasDiscount": true,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": false
+          }
+        },
+        {
+          "story": "MapCard",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "variant": "map",
+            "showSuperhostBadge": false,
+            "showCloseButton": true,
+            "hasDiscount": false,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": false
+          }
+        },
+        {
+          "story": "SleepCard",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "variant": "sleep",
+            "showSuperhostBadge": false,
+            "showCloseButton": false,
+            "hasDiscount": false,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": false
+          }
+        },
+        {
+          "story": "ReservationCard",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "variant": "reservation",
+            "showSuperhostBadge": false,
+            "showCloseButton": false,
+            "hasDiscount": true,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": true
+          }
+        },
+        {
+          "story": "ReservationConfirmationCard",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "variant": "reservation-confirmation",
+            "showSuperhostBadge": false,
+            "showCloseButton": false,
+            "hasDiscount": false,
+            "superhost": true,
+            "aircover": true,
+            "showReserveButton": false
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "variant": "default",
+            "showSuperhostBadge": false,
+            "showCloseButton": false,
+            "hasDiscount": false,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": false
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "variant": "discount",
+            "showSuperhostBadge": true,
+            "showCloseButton": false,
+            "hasDiscount": true,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": false
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "variant": "map",
+            "showSuperhostBadge": false,
+            "showCloseButton": true,
+            "hasDiscount": false,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": false
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "variant": "sleep",
+            "showSuperhostBadge": false,
+            "showCloseButton": false,
+            "hasDiscount": false,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": false
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "variant": "reservation",
+            "showSuperhostBadge": false,
+            "showCloseButton": false,
+            "hasDiscount": true,
+            "superhost": false,
+            "aircover": false,
+            "showReserveButton": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Card/Card.stories.tsx",
+          "props": {
+            "variant": "reservation-confirmation",
+            "showSuperhostBadge": false,
+            "showCloseButton": false,
+            "hasDiscount": false,
+            "superhost": true,
+            "aircover": true,
+            "showReserveButton": false
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "7359aacdeb3ff6c7e37accad00ca110361d4056e8529e497ad316f79a1422421",
+        "cssHash": "a3bb471286c47f56e22d1e38c07383d23e954047b4d3e099c7055bc4eab195b0",
+        "dependencyHash": "b958d6f7aa9fb07bf036286c3f039037360fffd90901f4c57da4cd516a0bb1d9"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "295032d0f02bf25fc57bd65fe0d63595b25304e71b7ca0dcba21a9b15c760dd0"
+      }
+    },
+    "Link": {
+      "reviewVersion": 2,
+      "reviewer": "Sun",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/Ynmq1VOvQbzdeHBGMW0btS/Airbnb-UI-Kit--Community-?node-id=238-2309&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "subtle",
+            "size": "small",
+            "hasIcon": false
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "subtle-chevron",
+            "size": "medium",
+            "hasIcon": true
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "underlined",
+            "size": "small",
+            "hasIcon": false
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "legal",
+            "size": "small",
+            "hasIcon": false
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Subtle, SubtleChevron, Underlined, Legal, Focus, Matrix, Matrix, Matrix, Matrix; appearance:true, keyboard:true; ",
+      "reviewedAt": "2026-11-26T13:10:07.560Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Subtle",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "subtle",
+            "size": "small",
+            "hasIcon": false
+          }
+        },
+        {
+          "story": "SubtleChevron",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "subtle-chevron",
+            "size": "medium",
+            "hasIcon": true
+          }
+        },
+        {
+          "story": "Underlined",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "underlined",
+            "size": "small",
+            "hasIcon": false
+          }
+        },
+        {
+          "story": "Legal",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "legal",
+            "size": "small",
+            "hasIcon": false
+          }
+        },
+        {
+          "story": "Focus",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "subtle",
+            "size": "small",
+            "hasIcon": false
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "subtle",
+            "size": "small",
+            "hasIcon": false
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "subtle-chevron",
+            "size": "medium",
+            "hasIcon": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "underlined",
+            "size": "small",
+            "hasIcon": false
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Link/Link.stories.tsx",
+          "props": {
+            "variant": "legal",
+            "size": "small",
+            "hasIcon": false
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "4481a3aa27e707aadf22d3f3a782c1d91ba9980e99ce9ce51acffb7220cfdb94",
+        "cssHash": "a19c196cd50b7182e2db870e7b802e6d0c964c896016fcad294f72acbad8df1a",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "295032d0f02bf25fc57bd65fe0d63595b25304e71b7ca0dcba21a9b15c760dd0"
+      }
+    },
+    "Button": {
+      "reviewVersion": 2,
+      "reviewer": "Sun",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/Ynmq1VOvQbzdeHBGMW0btS/Airbnb-UI-Kit--Community-?node-id=238-2153&m=dev"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "primary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tertiary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tertiary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "full-width",
+            "hasIcon": true,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "small",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "primary",
+            "size": "small",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "small",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "secondary",
+            "size": "small",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tertiary",
+            "size": "small",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "hover",
+            "active",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "tertiary",
+            "size": "small",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          },
+          "states": [
+            "default",
+            "disabled"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Primary, Secondary, Focus, PrimaryDisabled, SecondaryDisabled, Tertiary, TertiaryDisabled, HasIcon, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix; appearance:true, pointer:true, keyboard:true, disabled:true; ",
+      "reviewedAt": "2026-11-26T13:14:53.005Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "pointer",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        },
+        {
+          "id": "disabled",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Primary",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Secondary",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Focus",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "PrimaryDisabled",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "SecondaryDisabled",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Tertiary",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "TertiaryDisabled",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "HasIcon",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "full-width",
+            "hasIcon": true,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "small",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "primary",
+            "size": "small",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "small",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "secondary",
+            "size": "small",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "full-width",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "small",
+            "hasIcon": false,
+            "loading": false,
+            "type": "button"
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/Button/Button.stories.tsx",
+          "props": {
+            "variant": "tertiary",
+            "size": "small",
+            "hasIcon": false,
+            "loading": false,
+            "disabled": true,
+            "type": "button"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "f31640edb7fa9bf74e98478c7e8e3314c8bf4dc14fbacc5e8e0b5051987f9566",
+        "cssHash": "5d665c77f13b52a807342d9a8ecff77f395152da6c51288246ef4f6c9ce9484f",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "295032d0f02bf25fc57bd65fe0d63595b25304e71b7ca0dcba21a9b15c760dd0"
+      }
+    },
+    "ThemeCard": {
+      "reviewVersion": 2,
+      "reviewer": "cat catalog.json | grep '\"name\"'",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/Ynmq1VOvQbzdeHBGMW0btS/Airbnb-UI-Kit--Community-?node-id=472-7691"
+      },
+      "scope": [
+        {
+          "props": {},
+          "states": [
+            "default",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default; appearance:true, keyboard:true; ",
+      "reviewedAt": "2026-11-28T07:40:48.190Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src/components/ThemeCard/ThemeCard.stories.tsx",
+          "props": {}
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "6ede92bc510a21f1bdef9ec245466af0e4a54acce7ee4cc02c2a1fccba63804e",
+        "cssHash": "afb74786d0427bdd92cd195cc58de314434d45fca4d21e8a07b7f1e34849f121",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "3dddc4c0f7c2e362abc93428e13c0e6e8bb534e504eb82f1d5447a809e15a9d4"
+      }
+    },
+    "CategoryIcon": {
+      "reviewVersion": 2,
+      "reviewer": "Sun",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/Ynmq1VOvQbzdeHBGMW0btS/Airbnb-UI-Kit--Community-?node-id=452-5934"
+      },
+      "scope": [
+        {
+          "props": {
+            "name": "city",
+            "size": "md",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "new-hotel",
+            "size": "md",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "beach",
+            "size": "md",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "mountain",
+            "size": "md",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "family-friendly",
+            "size": "md",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "pet",
+            "size": "md",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "country-side",
+            "size": "md",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "historical",
+            "size": "md",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "artistic",
+            "size": "md",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "all",
+            "size": "md",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "city",
+            "size": "sm",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "city",
+            "size": "lg",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "beach",
+            "size": "md",
+            "decorative": false
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "new-hotel",
+            "size": "sm",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "beach",
+            "size": "sm",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "mountain",
+            "size": "sm",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "family-friendly",
+            "size": "sm",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "pet",
+            "size": "sm",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "country-side",
+            "size": "sm",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "historical",
+            "size": "sm",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "artistic",
+            "size": "sm",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "all",
+            "size": "sm",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "new-hotel",
+            "size": "lg",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "beach",
+            "size": "lg",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "mountain",
+            "size": "lg",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "family-friendly",
+            "size": "lg",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "pet",
+            "size": "lg",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "country-side",
+            "size": "lg",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "historical",
+            "size": "lg",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "artistic",
+            "size": "lg",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        },
+        {
+          "props": {
+            "name": "all",
+            "size": "lg",
+            "decorative": true
+          },
+          "states": [
+            "default",
+            "static"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Default, AllIcons, AllIcons, AllIcons, AllIcons, AllIcons, AllIcons, AllIcons, AllIcons, AllIcons, AllIcons, Sizes, Sizes, Sizes, Meaningful, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, Matrix, InputContract; appearance:true; ",
+      "reviewedAt": "2026-11-28T07:41:27.334Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Default",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "city",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "AllIcons",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "city",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "AllIcons",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "new-hotel",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "AllIcons",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "beach",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "AllIcons",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "mountain",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "AllIcons",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "family-friendly",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "AllIcons",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "pet",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "AllIcons",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "country-side",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "AllIcons",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "historical",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "AllIcons",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "artistic",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "AllIcons",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "all",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Sizes",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "city",
+            "size": "sm",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Sizes",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "city",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Sizes",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "city",
+            "size": "lg",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Meaningful",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "beach",
+            "size": "md",
+            "decorative": false
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "city",
+            "size": "sm",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "new-hotel",
+            "size": "sm",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "beach",
+            "size": "sm",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "mountain",
+            "size": "sm",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "family-friendly",
+            "size": "sm",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "pet",
+            "size": "sm",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "country-side",
+            "size": "sm",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "historical",
+            "size": "sm",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "artistic",
+            "size": "sm",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "all",
+            "size": "sm",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "city",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "new-hotel",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "beach",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "mountain",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "family-friendly",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "pet",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "country-side",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "historical",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "artistic",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "all",
+            "size": "md",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "city",
+            "size": "lg",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "new-hotel",
+            "size": "lg",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "beach",
+            "size": "lg",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "mountain",
+            "size": "lg",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "family-friendly",
+            "size": "lg",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "pet",
+            "size": "lg",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "country-side",
+            "size": "lg",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "historical",
+            "size": "lg",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "artistic",
+            "size": "lg",
+            "decorative": true
+          }
+        },
+        {
+          "story": "Matrix",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "all",
+            "size": "lg",
+            "decorative": true
+          }
+        },
+        {
+          "story": "InputContract",
+          "file": "src/components/CategoryIcon/CategoryIcon.stories.tsx",
+          "props": {
+            "name": "city",
+            "size": "md",
+            "decorative": true
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "38ad0f896fbbdd515d06b6ce463977691654407cd37df8d146f5a0971901a4ba",
+        "cssHash": "55ad2064ed2a125d92b56e08348c50c53763354ede6a2307d036bc860917f13e",
+        "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "3dddc4c0f7c2e362abc93428e13c0e6e8bb534e504eb82f1d5447a809e15a9d4"
+      }
+    },
+    "Navigation": {
+      "reviewVersion": 2,
+      "reviewer": "Sun",
+      "source": {
+        "kind": "figma",
+        "ref": "https://www.figma.com/design/Ynmq1VOvQbzdeHBGMW0btS/Airbnb-UI-Kit--Community-?node-id=235-2441"
+      },
+      "scope": [
+        {
+          "props": {
+            "variant": "main"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "compact-search"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "expanded-search"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        },
+        {
+          "props": {
+            "variant": "category-filter"
+          },
+          "states": [
+            "default",
+            "focus"
+          ]
+        }
+      ],
+      "evidenceId": "Storybook: Main, CompactSearch, ExpandedSearch, CategoryFilter, AllVariants, AllVariants, AllVariants, AllVariants, TabOrder, TabOrder; appearance:true, keyboard:true; ",
+      "reviewedAt": "2026-11-28T08:10:53.584Z",
+      "note": "",
+      "checklist": [
+        {
+          "id": "appearance",
+          "passed": true
+        },
+        {
+          "id": "keyboard",
+          "passed": true
+        }
+      ],
+      "examples": [
+        {
+          "story": "Main",
+          "file": "src/components/Navigation/Navigation.stories.tsx",
+          "props": {
+            "variant": "main"
+          }
+        },
+        {
+          "story": "CompactSearch",
+          "file": "src/components/Navigation/Navigation.stories.tsx",
+          "props": {
+            "variant": "compact-search"
+          }
+        },
+        {
+          "story": "ExpandedSearch",
+          "file": "src/components/Navigation/Navigation.stories.tsx",
+          "props": {
+            "variant": "expanded-search"
+          }
+        },
+        {
+          "story": "CategoryFilter",
+          "file": "src/components/Navigation/Navigation.stories.tsx",
+          "props": {
+            "variant": "category-filter"
+          }
+        },
+        {
+          "story": "AllVariants",
+          "file": "src/components/Navigation/Navigation.stories.tsx",
+          "props": {
+            "variant": "main"
+          }
+        },
+        {
+          "story": "AllVariants",
+          "file": "src/components/Navigation/Navigation.stories.tsx",
+          "props": {
+            "variant": "compact-search"
+          }
+        },
+        {
+          "story": "AllVariants",
+          "file": "src/components/Navigation/Navigation.stories.tsx",
+          "props": {
+            "variant": "expanded-search"
+          }
+        },
+        {
+          "story": "AllVariants",
+          "file": "src/components/Navigation/Navigation.stories.tsx",
+          "props": {
+            "variant": "category-filter"
+          }
+        },
+        {
+          "story": "TabOrder",
+          "file": "src/components/Navigation/Navigation.stories.tsx",
+          "props": {
+            "variant": "main"
+          }
+        },
+        {
+          "story": "TabOrder",
+          "file": "src/components/Navigation/Navigation.stories.tsx",
+          "props": {
+            "variant": "compact-search"
+          }
+        }
+      ],
+      "behavior": {
+        "decision": "approved",
+        "codeHash": "891b4e9b1f6f95936b8aad8acf5b7f95b1d94540114a27a788745f17c9239c7c",
+        "cssHash": "ee1b7b8be2f4c2b410a7ecdbb0288453436d5f3638ca5af2cc0b043933a81e6a",
+        "dependencyHash": "14cc91641c52d237efbcb8b0d1157725156d9b166dd44fd956c6e3a9a0c3af7b"
+      },
+      "visual": {
+        "decision": "approved",
+        "tokensHash": "3dddc4c0f7c2e362abc93428e13c0e6e8bb534e504eb82f1d5447a809e15a9d4"
+      }
+    }
+  }
+}

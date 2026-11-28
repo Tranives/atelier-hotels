@@ -1,0 +1,94 @@
+/* Link — semantic/layout tokens only (G1). */
+
+.ds-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing);
+  font-family: var(--font-sans);
+  font-weight: 590;
+  line-height: normal;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--color-text);
+}
+
+/* Subtle variant — small size (14px, no underline, semibold) */
+.ds-link--subtle.ds-link--small {
+  font-size: calc(var(--spacing) * 3.5);
+  text-decoration: none !important;
+  border-bottom: none;
+}
+
+/* Subtle variant — medium size (14px, no underline, semibold) */
+.ds-link--subtle.ds-link--medium {
+  font-size: calc(var(--spacing) * 3.5);
+  text-decoration: none !important;
+  border-bottom: none;
+}
+
+/* Subtle-chevron variant — medium size with icon (14px, semibold) */
+.ds-link--subtle-chevron {
+  font-size: calc(var(--spacing) * 3.5);
+  text-decoration: none !important;
+  border-bottom: none;
+}
+
+/* Underlined variant — small size (12px, underlined, regular weight) */
+.ds-link--underlined {
+  font-size: var(--text-type-body-copy-12pt-regular);
+  font-weight: var(--font-weight-type-body-copy-12pt-regular);
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+}
+
+/* Legal variant — small size (12px, underlined, blue, regular weight) */
+.ds-link--legal {
+  font-size: var(--text-type-body-copy-12pt-regular);
+  font-weight: var(--font-weight-type-body-copy-12pt-regular);
+  color: var(--color-info);
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+}
+
+/* Focus states — border around text */
+.ds-link--subtle.ds-link--small:focus-visible {
+  border: calc(var(--border-width-thin) * 1.5) solid var(--color-text);
+  border-radius: var(--radius-sm);
+  padding: calc(var(--spacing) / 2);
+  outline: none;
+  text-decoration: none !important;
+}
+
+.ds-link--subtle.ds-link--medium:focus-visible,
+.ds-link--subtle-chevron:focus-visible {
+  border: var(--border-width-thick) solid var(--color-text);
+  border-radius: var(--radius-sm);
+  padding: calc(var(--spacing) / 2);
+  outline: none;
+  text-decoration: none !important;
+}
+
+.ds-link--underlined:focus-visible {
+  border: var(--border-width-thick) solid var(--color-text);
+  border-radius: var(--radius-sm);
+  padding: calc(var(--spacing) / 2);
+  outline: none;
+}
+
+.ds-link--legal:focus-visible {
+  border: var(--border-width-thick) solid var(--color-info);
+  border-radius: calc(var(--radius-sm) / 2);
+  padding: calc(var(--spacing) / 2);
+  outline: none;
+}
+
+/* Icon styling */
+.ds-link__icon {
+  display: inline-block;
+  flex-shrink: 0;
+  color: var(--color-text);
+}

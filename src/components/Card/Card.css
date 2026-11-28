@@ -1,0 +1,480 @@
+/* Card — semantic/layout tokens only (G1). */
+
+.ds-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-sans);
+  width: calc(var(--spacing) * 70); /* 280px */
+}
+
+/* Image section */
+.ds-card__image-section {
+  position: relative;
+  width: 100%;
+}
+
+.ds-card__image-placeholder {
+  width: 100%;
+  background-color: var(--color-text-disabled);
+  border-radius: var(--radius-lg);
+}
+
+.ds-card__image {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg);
+  object-fit: cover;
+  display: block;
+}
+
+/* Variant-specific image aspect ratios */
+.ds-card--default .ds-card__image-placeholder,
+.ds-card--default .ds-card__image,
+.ds-card--discount .ds-card__image-placeholder,
+.ds-card--discount .ds-card__image {
+  aspect-ratio: 20 / 19;
+}
+
+.ds-card--map .ds-card__image-placeholder,
+.ds-card--map .ds-card__image {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.ds-card--sleep .ds-card__image-placeholder,
+.ds-card--sleep .ds-card__image {
+  aspect-ratio: 16 / 11;
+}
+
+/* Superhost badge */
+.ds-card__superhost-badge {
+  position: absolute;
+  top: calc(var(--spacing) * 3); /* 12px */
+  left: calc(var(--spacing) * 3); /* 12px */
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-size: var(--text-type-body-copy-12pt-regular);
+  font-weight: var(--font-weight-type-body-copy-13pt-semibold); /* 590 - closest available */
+  padding: calc(var(--spacing) * 1) calc(var(--spacing) * 2); /* 4px 8px */
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Close button - translucent dark circle with white X */
+.ds-card__close-button {
+  position: absolute;
+  top: calc(var(--spacing) * 3); /* 12px */
+  left: calc(var(--spacing) * 3); /* 12px */
+  width: calc(var(--spacing) * 6); /* 24px */
+  height: calc(var(--spacing) * 6); /* 24px */
+  background: var(--color-overlay);
+  border: none;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-bg);
+  padding: 0;
+}
+
+/* Heart button */
+.ds-card__heart-button {
+  position: absolute;
+  top: calc(var(--spacing) * 3); /* 12px */
+  right: calc(var(--spacing) * 3); /* 12px */
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Pagination dots */
+.ds-card__pagination {
+  position: absolute;
+  bottom: calc(var(--spacing) * 3); /* 12px */
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Content area */
+.ds-card__content {
+  padding: calc(var(--spacing) * 3) 0; /* 12px */
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing); /* 4px */
+}
+
+.ds-card--map .ds-card__content {
+  background-color: var(--color-bg);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 4); /* 12px 16px */
+}
+
+/* Title row with rating */
+.ds-card__title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: calc(var(--spacing) * 2); /* 8px */
+}
+
+.ds-card__title {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-semibold);
+  color: var(--color-text);
+  margin: 0;
+  line-height: normal;
+  flex: 1;
+}
+
+.ds-card__title--sleep {
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: 510;
+}
+
+.ds-card__rating {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing); /* 4px */
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text);
+  flex-shrink: 0;
+}
+
+.ds-card__star {
+  font-size: var(--text-type-body-copy-14pt-regular);
+}
+
+/* Description */
+.ds-card__description {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: normal;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Subtitle */
+.ds-card__subtitle {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: normal;
+}
+
+/* Date */
+.ds-card__date {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: normal;
+}
+
+/* Price section */
+.ds-card__price-section {
+  margin-top: var(--spacing); /* 4px */
+}
+
+.ds-card__price-row {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing); /* 4px */
+  flex-wrap: wrap;
+}
+
+.ds-card__price {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-semibold);
+  color: var(--color-text);
+}
+
+.ds-card__price-unit {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text);
+}
+
+.ds-card__original-price {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text-secondary);
+  text-decoration: line-through;
+}
+
+.ds-card__total-price {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text-secondary);
+  text-decoration: underline;
+  margin: var(--spacing) 0 0 0; /* 4px */
+}
+
+.ds-card__date-inline {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text-secondary);
+}
+
+/* Map variant shadow */
+.ds-card--map {
+  box-shadow: var(--shadow-elevation-03);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--color-bg);
+}
+
+/* ============================================
+   Reservation variants (reservation, reservation-confirmation)
+   ============================================ */
+
+.ds-card--reservation,
+.ds-card--reservation-confirmation {
+  width: auto;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-elevation-03);
+  padding: calc(var(--spacing) * 6); /* 24px */
+}
+
+/* Listing summary (reservation-confirmation) */
+.ds-card__listing-summary {
+  display: flex;
+  gap: calc(var(--spacing) * 4); /* 16px */
+  margin-bottom: calc(var(--spacing) * 4); /* 16px */
+}
+
+.ds-card__listing-image {
+  width: 104px;
+  height: 104px;
+  flex-shrink: 0;
+}
+
+.ds-card__listing-image .ds-card__image-placeholder,
+.ds-card__listing-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+}
+
+.ds-card__listing-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing); /* 4px */
+}
+
+.ds-card__listing-type {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.ds-card__listing-title {
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-type-body-copy-16pt-semibold);
+  color: var(--color-text);
+  margin: 0;
+  line-height: normal;
+}
+
+.ds-card__listing-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing); /* 4px */
+  font-size: var(--text-type-body-copy-14pt-regular);
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.ds-card__listing-rating {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.ds-card__listing-reviews {
+  color: var(--color-text);
+}
+
+.ds-card__meta-separator {
+  color: var(--color-text-secondary);
+}
+
+.ds-card__superhost-text {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing); /* 4px */
+  color: var(--color-text);
+}
+
+/* AirCover banner */
+.ds-card__aircover-banner {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing); /* 4px */
+  padding: calc(var(--spacing) * 3) 0; /* 12px 0 */
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ds-card__aircover-text {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.ds-card__aircover-logo {
+  display: flex;
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-type-body-copy-16pt-semibold);
+}
+
+.ds-card__aircover-air {
+  color: var(--color-primary);
+}
+
+.ds-card__aircover-cover {
+  color: var(--color-text);
+}
+
+/* Price details heading */
+.ds-card__price-details-heading {
+  font-size: var(--text-type-header-22pt-semibold);
+  font-weight: var(--font-weight-type-header-22pt-semibold);
+  color: var(--color-text);
+  margin: calc(var(--spacing) * 4) 0; /* 16px 0 */
+}
+
+/* Reservation header row */
+.ds-card__reservation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: calc(var(--spacing) * 4); /* 16px */
+}
+
+.ds-card__reservation-price {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing); /* 4px */
+}
+
+.ds-card__reservation-rating {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing); /* 4px */
+  font-size: var(--text-type-body-copy-14pt-regular);
+  color: var(--color-text);
+}
+
+/* Date picker box */
+.ds-card__date-picker-box {
+  border: 1px solid var(--color-text-disabled);
+  border-radius: var(--radius-md);
+  margin-bottom: calc(var(--spacing) * 4); /* 16px */
+}
+
+.ds-card__date-picker-row {
+  display: flex;
+  border-bottom: 1px solid var(--color-text-disabled);
+}
+
+.ds-card__date-picker-row:last-child {
+  border-bottom: none;
+}
+
+.ds-card__date-picker-row--bottom {
+  border-bottom: none;
+}
+
+.ds-card__date-picker-cell {
+  flex: 1;
+  padding: calc(var(--spacing) * 3); /* 12px */
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ds-card__date-picker-cell--right {
+  border-left: 1px solid var(--color-text-disabled);
+}
+
+.ds-card__date-picker-label {
+  font-size: 10px;
+  font-weight: var(--font-weight-type-mirco-text-10pt-semibold);
+  color: var(--color-text-secondary);
+  letter-spacing: 0.5px;
+}
+
+.ds-card__date-picker-value {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text);
+}
+
+/* Charge note */
+.ds-card__charge-note {
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text-secondary);
+  text-align: center;
+  margin: calc(var(--spacing) * 3) 0; /* 12px 0 */
+}
+
+/* Price breakdown */
+.ds-card__price-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 3); /* 12px */
+  margin: calc(var(--spacing) * 4) 0; /* 16px 0 */
+}
+
+.ds-card__price-breakdown-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ds-card__breakdown-amount {
+  font-size: 16px;
+  font-weight: var(--font-weight-type-body-copy-16pt-regular);
+  color: var(--color-text);
+}
+
+.ds-card__discount-amount {
+  font-size: 16px;
+  font-weight: var(--font-weight-type-body-copy-16pt-regular);
+  color: var(--color-success);
+}
+.ds-card__footer-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: calc(var(--spacing) * 4); /* 16px */
+  border-top: 1px solid var(--color-border);
+  margin-top: calc(var(--spacing) * 4); /* 16px */
+}
+
+.ds-card__total-label {
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-type-body-copy-16pt-semibold);
+  color: var(--color-text);
+}
+
+.ds-card__total-price {
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-type-body-copy-16pt-semibold);
+  color: var(--color-text);
+}

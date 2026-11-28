@@ -1,0 +1,68 @@
+/* ThemeCard — semantic/layout tokens only (G1). */
+
+.ds-theme-card {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 3); /* 12px */
+  width: calc(var(--spacing) * 80.75); /* 323px — Figma base width */
+  font-family: var(--font-sans);
+}
+
+/* Image area — 2:3 aspect ratio matching Figma 323×489 */
+.ds-theme-card__image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 323 / 489;
+  overflow: hidden;
+}
+
+.ds-theme-card__image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Content area */
+.ds-theme-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 5); /* 20px */
+}
+
+.ds-theme-card__text {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Subtitle — 14px regular, secondary color for hierarchy */
+.ds-theme-card__subtitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-type-body-copy-14pt-regular);
+  font-weight: var(--font-weight-type-body-copy-14pt-regular);
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: normal;
+}
+
+/* Title — 32px semibold (derived from --spacing: 4px × 8 = 32px) */
+.ds-theme-card__title {
+  font-family: var(--font-sans);
+  font-size: calc(var(--spacing) * 8);
+  font-weight: 590;
+  color: var(--color-text);
+  margin: 0;
+  line-height: normal;
+}
+
+/* Action link — 16px regular, underlined */
+.ds-theme-card__link {
+  font-family: var(--font-sans);
+  font-size: var(--text-type-body-copy-16pt-regular);
+  font-weight: var(--font-weight-type-body-copy-16pt-regular);
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-position: from-font;
+}

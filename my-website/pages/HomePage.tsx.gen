@@ -1,0 +1,11 @@
+// ds-page-plan: docs/plans/pages/AtelierHotels.md de49ac0d1fac5d2a02052e8116536e8b162191898acb6cc7495179526dec85e6
+import { Card } from "@/components/Card";
+import { Link } from "@/components/Link";
+import { Search } from "@/components/Search";
+import { Text } from "@/components/Text";
+import "./HomePage.css";
+
+export default function HomePage() {
+
+  return (<main className="page-Home"><section className="page-Home__navigation" data-section="navigation"><Link key="brand-link" variant={"subtle"} size={"small"} href={"/"}>{"ATELIER HOTELS"}</Link><Link key="become-host-link" variant={"subtle"} size={"small"} href={"#"}>{"Become a Host"}</Link></section><section className="page-Home__hero" data-section="hero"><Text key="hero-title" as={"h1"} variant={"title"}>{"Stay in the World's Most Architectural Boutique Hotels."}</Text><Search key="search-bar" size={"lg"} label={"Search destinations"}></Search></section><section className="page-Home__curated-collection" data-section="curated-collection"><Text key="collection-heading" as={"h2"} variant={"title"}>{"Curated Collection"}</Text><Card key="hotel-card-egypt" variant={"default"} title={"Al-Bahr Desert Oasis & Pool Suites"} subtitle={"Sahl Hasheesh, Red Sea · Egypt"} price={"$460 night"} rating={4.96} reviewCount={128}></Card><Card key="hotel-card-japan" variant={"default"} title={"Naoshima Concrete Sea Sanctuary"} subtitle={"Higashiyama, Kyoto · Japan"} price={"$510 night"} rating={4.98} reviewCount={164}></Card><Card key="hotel-card-switzerland" variant={"default"} title={"Vals Thermal Stone Alpine Lodge"} subtitle={"Vals, Graubünden · Switzerland"} price={"$560 night"} rating={4.97} reviewCount={142}></Card></section></main>);
+}

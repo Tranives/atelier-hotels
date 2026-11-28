@@ -1,0 +1,140 @@
+// ds-page-plan: docs/plans/pages/Airbnb.md e61aef40a537a9b7e1a708e7312acdfd976bc938540377fc07a47e7d5ac2a0d9
+import { useState } from "react";
+import { Button } from "@/components/Button";
+import { Card } from "@/components/Card";
+import { Link } from "@/components/Link";
+import { Search } from "@/components/Search";
+import { Tabs } from "@/components/Tabs";
+import { Text } from "@/components/Text";
+import "./HomePage.css";
+
+export default function HomePage() {
+  const categoryItems = [
+    { id: "all", label: "All", content: null },
+    { id: "homes", label: "Homes", content: null },
+    { id: "hotels", label: "Hotels", content: null },
+    { id: "experiences", label: "Experience", content: null },
+    { id: "services", label: "Services", content: null },
+  ];
+
+  const typeItems = [
+    { id: "hotels", label: "Hotels", content: null },
+    { id: "motel", label: "Motel", content: null },
+    { id: "guesthouse", label: "Guesthouse", content: null },
+    { id: "resort", label: "Resort", content: null },
+  ];
+
+  const inspirationItems = [
+    { id: "popular", label: "Popular", content: null },
+    { id: "arts", label: "Arts & culture", content: null },
+    { id: "beach", label: "Beach", content: null },
+    { id: "mountains", label: "Mountains", content: null },
+    { id: "outdoors", label: "Outdoors", content: null },
+    { id: "things", label: "Things to do", content: null },
+    { id: "tips", label: "Travel tips & inspiration", content: null },
+    { id: "apartments", label: "Airbnb-friendly apartments", content: null },
+  ];
+
+  const [selectedCategory, setSelectedCategory] = useState("all");
+  const [selectedType, setSelectedType] = useState("hotels");
+
+  const handleCategoryChange = (id: string) => {
+    setSelectedCategory(id);
+  };
+
+  const handleSearch = () => {
+    console.log("Search triggered");
+  };
+
+  const handleTypeChange = (id: string) => {
+    setSelectedType(id);
+  };
+
+  const handleInspirationChange = (id: string) => {
+    console.log("Inspiration category:", id);
+  };
+
+  return (
+    <main className="page-Home">
+      <section className="page-Home__navigation" data-section="navigation">
+        <Text as="span" variant="title" key="logo">airbnb</Text>
+        <Link href="#" variant="subtle" size="small" key="become-host-link">Become a Host</Link>
+      </section>
+      <section className="page-Home__hero" data-section="hero">
+        <Text as="h1" variant="title" key="hero-title">Start Your Trip with Airbnb</Text>
+        <Tabs variant="line" size="sm" label="Category filter" items={categoryItems} defaultTab="all" onTabChange={handleCategoryChange} key="category-tabs" />
+        <Search size="lg" label="Search destinations" onChange={handleSearch} key="search-bar" />
+        <Button variant="primary" size="small" key="search-button">Search</Button>
+      </section>
+      <section className="page-Home__reservations" data-section="reservations">
+        <Text as="h2" variant="title" key="reservations-title">Your reservation</Text>
+        <Card variant="reservation" title="tiny house, tiny farm" listingType="CANCELED" hasDiscount={true} showReserveButton={true} key="reservation-card-1" />
+      </section>
+      <section className="page-Home__stay-in-seoul" data-section="stay-in-seoul">
+        <Text as="h2" variant="title" key="stay-title">Stay in Seoul</Text>
+        <Tabs variant="line" size="md" label="Accommodation type" items={typeItems} defaultTab="hotels" onTabChange={handleTypeChange} key="type-tabs" />
+        <Card variant="default" title="Groveland, California" subtitle="Yosemite National Park" dateRange="Oct 23 - 28" price="$289 night" rating={4.91} key="listing-card-1" />
+        <Card variant="default" title="Seoul, South Korea" subtitle="Gangnam District" dateRange="Nov 5 - 10" price="$156 night" rating={4.85} key="listing-card-2" />
+        <Card variant="default" title="Busan, South Korea" subtitle="Haeundae Beach" dateRange="Dec 1 - 6" price="$198 night" rating={4.92} key="listing-card-3" />
+        <Card variant="default" title="Jeju, South Korea" subtitle="Seogwipo" dateRange="Jan 10 - 15" price="$245 night" rating={4.88} key="listing-card-4" />
+      </section>
+      <section className="page-Home__inspiration" data-section="inspiration">
+        <Text as="h2" variant="title" key="inspiration-title">Inspiration for future getaways</Text>
+        <Tabs variant="line" size="md" label="Destination category" items={inspirationItems} defaultTab="popular" onTabChange={handleInspirationChange} key="inspiration-tabs" />
+        <Link href="#" variant="subtle" size="small" key="destination-1">Washington / Apartment rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-2">West Palm Beach / Cottage rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-3">Savannah / Villa rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-4">Manhattan / Vacation rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-5">Kansas City / Apartment rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-6">Destin / House rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-7">Amsterdam / Cabin rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-8">St. Petersburg / Vacation rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-9">Las Vegas / House rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-10">Cartagena / Villa rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-11">Milan / Condo rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-12">Pocono Mountains / Monthly Rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-13">Sacramento / Apartment rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-14">Jersey City / House rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-15">Broken Bow / Cottage rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-16">Osaka / House rentals</Link>
+        <Link href="#" variant="subtle" size="small" key="destination-17">Sarasota / House rentals</Link>
+        <Link href="#" variant="subtle-chevron" size="medium" hasIcon key="show-more">Show more</Link>
+      </section>
+      <section className="page-Home__footer" data-section="footer">
+        <Text as="h3" variant="body-sm" key="footer-support-title">Support</Text>
+        <Link href="#" variant="legal" size="small" key="footer-support-1">Help Center</Link>
+        <Link href="#" variant="legal" size="small" key="footer-support-2">Get help with a safety issue</Link>
+        <Link href="#" variant="legal" size="small" key="footer-support-3">AirCover</Link>
+        <Link href="#" variant="legal" size="small" key="footer-support-4">Travel insurance</Link>
+        <Link href="#" variant="legal" size="small" key="footer-support-5">Anti-discrimination</Link>
+        <Link href="#" variant="legal" size="small" key="footer-support-6">Disability support</Link>
+        <Link href="#" variant="legal" size="small" key="footer-support-7">Cancellation options</Link>
+        <Link href="#" variant="legal" size="small" key="footer-support-8">Report neighborhood concern</Link>
+        <Text as="h3" variant="body-sm" key="footer-hosting-title">Hosting</Text>
+        <Link href="#" variant="legal" size="small" key="footer-hosting-1">Airbnb your home</Link>
+        <Link href="#" variant="legal" size="small" key="footer-hosting-2">Airbnb your hotel</Link>
+        <Link href="#" variant="legal" size="small" key="footer-hosting-3">Airbnb your experience</Link>
+        <Link href="#" variant="legal" size="small" key="footer-hosting-4">Airbnb your service</Link>
+        <Link href="#" variant="legal" size="small" key="footer-hosting-5">AirCover for Hosts</Link>
+        <Link href="#" variant="legal" size="small" key="footer-hosting-6">Earnings Protection</Link>
+        <Link href="#" variant="legal" size="small" key="footer-hosting-7">Hosting resources</Link>
+        <Link href="#" variant="legal" size="small" key="footer-hosting-8">Community Center</Link>
+        <Link href="#" variant="legal" size="small" key="footer-hosting-9">Hosting responsibly</Link>
+        <Link href="#" variant="legal" size="small" key="footer-hosting-10">Airbnb-friendly apartments</Link>
+        <Link href="#" variant="legal" size="small" key="footer-hosting-11">Join a free hosting class</Link>
+        <Link href="#" variant="legal" size="small" key="footer-hosting-12">Find a co-host</Link>
+        <Link href="#" variant="legal" size="small" key="footer-hosting-13">Refer a host</Link>
+        <Text as="h3" variant="body-sm" key="footer-airbnb-title">Airbnb</Text>
+        <Link href="#" variant="legal" size="small" key="footer-airbnb-1">2026 Summer Release</Link>
+        <Link href="#" variant="legal" size="small" key="footer-airbnb-2">Newsroom</Link>
+        <Link href="#" variant="legal" size="small" key="footer-airbnb-3">Careers</Link>
+        <Link href="#" variant="legal" size="small" key="footer-airbnb-4">Investors</Link>
+        <Link href="#" variant="legal" size="small" key="footer-airbnb-5">Gift cards</Link>
+        <Link href="#" variant="legal" size="small" key="footer-airbnb-6">Airbnb.org emergency stays</Link>
+        <Text as="p" variant="body-sm" tone="secondary" key="footer-copyright">© 2026 Airbnb, Inc. · Privacy · Terms · Your Privacy Choices</Text>
+        <Link href="#" variant="legal" size="small" key="footer-locale-1">English (US)</Link>
+        <Link href="#" variant="legal" size="small" key="footer-locale-2">₩ KRW</Link>
+      </section>
+    </main>
+  );
+}

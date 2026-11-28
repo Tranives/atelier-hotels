@@ -1,0 +1,1 @@
+{"schema_version":2,"title":"ATELIER HOTELS","locale":"en","pages":[{"name":"Home","path":"/","entry":"my-website/pages/HomePage.tsx","title":"ATELIER HOTELS"},{"name":"ListingDetail","path":"/listing","entry":"my-website/pages/ListingDetailPage.tsx","title":"ATELIER HOTELS — Listing Detail"}],"routes":["/","/listing"]}

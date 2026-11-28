@@ -1,0 +1,20 @@
+.ds-category-icon {
+  display: inline-block;
+  flex: none;
+  color: currentColor;
+}
+
+.ds-category-icon--sm {
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 8);
+}
+
+.ds-category-icon--md {
+  width: calc(var(--spacing) * 10);
+  height: calc(var(--spacing) * 10);
+}
+
+.ds-category-icon--lg {
+  width: calc(var(--spacing) * 12);
+  height: calc(var(--spacing) * 12);
+}
