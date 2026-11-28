@@ -400,7 +400,8 @@
       "Bash(xargs *)",
       "Bash(git remote *)",
       "Bash(git status)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(git commit *)"
     ]
   },
   "hooks": {
