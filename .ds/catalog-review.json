@@ -1782,7 +1782,7 @@
         }
       ],
       "evidenceId": "Storybook: Main, CompactSearch, ExpandedSearch, CategoryFilter, AllVariants, AllVariants, AllVariants, AllVariants, TabOrder, TabOrder; appearance:true, keyboard:true; ",
-      "reviewedAt": "2026-11-28T08:10:53.584Z",
+      "reviewedAt": "2026-11-28T16:09:14.194Z",
       "note": "",
       "checklist": [
         {
@@ -1868,14 +1868,160 @@
       ],
       "behavior": {
         "decision": "approved",
-        "codeHash": "891b4e9b1f6f95936b8aad8acf5b7f95b1d94540114a27a788745f17c9239c7c",
-        "cssHash": "ee1b7b8be2f4c2b410a7ecdbb0288453436d5f3638ca5af2cc0b043933a81e6a",
+        "codeHash": "d91dba137d77e2b4775e34de2210ad5b48ec06a5f757a1a3e5f33d431873c5c8",
+        "cssHash": "987bbd655f7de96bf90b9c99f940cd2523115a612e34dcb8b46fe7eef51e6b7b",
         "dependencyHash": "14cc91641c52d237efbcb8b0d1157725156d9b166dd44fd956c6e3a9a0c3af7b"
       },
       "visual": {
         "decision": "approved",
-        "tokensHash": "3dddc4c0f7c2e362abc93428e13c0e6e8bb534e504eb82f1d5447a809e15a9d4"
+        "tokensHash": "daf581039e017d6056f31c19089046ad6c0bf6dd7a94bf852e46289b2cc639fd"
       }
     }
-  }
+  },
+  "history": [
+    {
+      "component": "Navigation",
+      "record": {
+        "reviewVersion": 2,
+        "reviewer": "Sun",
+        "source": {
+          "kind": "figma",
+          "ref": "https://www.figma.com/design/Ynmq1VOvQbzdeHBGMW0btS/Airbnb-UI-Kit--Community-?node-id=235-2441"
+        },
+        "scope": [
+          {
+            "props": {
+              "variant": "main"
+            },
+            "states": [
+              "default",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "compact-search"
+            },
+            "states": [
+              "default",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "expanded-search"
+            },
+            "states": [
+              "default",
+              "focus"
+            ]
+          },
+          {
+            "props": {
+              "variant": "category-filter"
+            },
+            "states": [
+              "default",
+              "focus"
+            ]
+          }
+        ],
+        "evidenceId": "Storybook: Main, CompactSearch, ExpandedSearch, CategoryFilter, AllVariants, AllVariants, AllVariants, AllVariants, TabOrder, TabOrder; appearance:true, keyboard:true; ",
+        "reviewedAt": "2026-11-28T08:10:53.584Z",
+        "note": "",
+        "checklist": [
+          {
+            "id": "appearance",
+            "passed": true
+          },
+          {
+            "id": "keyboard",
+            "passed": true
+          }
+        ],
+        "examples": [
+          {
+            "story": "Main",
+            "file": "src/components/Navigation/Navigation.stories.tsx",
+            "props": {
+              "variant": "main"
+            }
+          },
+          {
+            "story": "CompactSearch",
+            "file": "src/components/Navigation/Navigation.stories.tsx",
+            "props": {
+              "variant": "compact-search"
+            }
+          },
+          {
+            "story": "ExpandedSearch",
+            "file": "src/components/Navigation/Navigation.stories.tsx",
+            "props": {
+              "variant": "expanded-search"
+            }
+          },
+          {
+            "story": "CategoryFilter",
+            "file": "src/components/Navigation/Navigation.stories.tsx",
+            "props": {
+              "variant": "category-filter"
+            }
+          },
+          {
+            "story": "AllVariants",
+            "file": "src/components/Navigation/Navigation.stories.tsx",
+            "props": {
+              "variant": "main"
+            }
+          },
+          {
+            "story": "AllVariants",
+            "file": "src/components/Navigation/Navigation.stories.tsx",
+            "props": {
+              "variant": "compact-search"
+            }
+          },
+          {
+            "story": "AllVariants",
+            "file": "src/components/Navigation/Navigation.stories.tsx",
+            "props": {
+              "variant": "expanded-search"
+            }
+          },
+          {
+            "story": "AllVariants",
+            "file": "src/components/Navigation/Navigation.stories.tsx",
+            "props": {
+              "variant": "category-filter"
+            }
+          },
+          {
+            "story": "TabOrder",
+            "file": "src/components/Navigation/Navigation.stories.tsx",
+            "props": {
+              "variant": "main"
+            }
+          },
+          {
+            "story": "TabOrder",
+            "file": "src/components/Navigation/Navigation.stories.tsx",
+            "props": {
+              "variant": "compact-search"
+            }
+          }
+        ],
+        "behavior": {
+          "decision": "approved",
+          "codeHash": "891b4e9b1f6f95936b8aad8acf5b7f95b1d94540114a27a788745f17c9239c7c",
+          "cssHash": "ee1b7b8be2f4c2b410a7ecdbb0288453436d5f3638ca5af2cc0b043933a81e6a",
+          "dependencyHash": "14cc91641c52d237efbcb8b0d1157725156d9b166dd44fd956c6e3a9a0c3af7b"
+        },
+        "visual": {
+          "decision": "approved",
+          "tokensHash": "3dddc4c0f7c2e362abc93428e13c0e6e8bb534e504eb82f1d5447a809e15a9d4"
+        }
+      }
+    }
+  ]
 }

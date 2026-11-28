@@ -1,7 +1,7 @@
 ---
 kind: page
 site: AtelierHotels
-revision: 7
+revision: 8
 status: approved
 source_ref: my-docs/specs/plan.md; my-docs/inbox/Home-full.png; my-docs/inbox/Home-scrolled.png; my-docs/inbox/Detail-full.png; my-docs/inbox/Detail-top.jpeg; my-docs/inbox/Detail-sticky.jpeg; my-docs/inbox/category-next.png; my-docs/inbox/spotlight-japan.png.jpeg; my-docs/inbox/spotlight-switzerland.jpeg
 facts_complete: true
@@ -91,7 +91,7 @@ Complete visual layouts for Home (/) and ListingDetail (/listing) pages matching
           "items": [
             {
               "id": "hero-image",
-              "image": "barney-goodman-7ww-b-hpc2w-unsplash",
+              "image": "home-top",
               "alt": "Tropical pool deck with ocean view, palm trees and lounge chairs at sunset"
             },
             {
@@ -156,7 +156,7 @@ Complete visual layouts for Home (/) and ListingDetail (/listing) pages matching
             },
             {
               "id": "spotlight-image",
-              "image": "barney-goodman-7ww-b-hpc2w-unsplash",
+              "image": "egypt-full-view",
               "alt": "Al-Bahr Desert Oasis pool at sunset with palm trees"
             },
             {
@@ -263,7 +263,7 @@ Complete visual layouts for Home (/) and ListingDetail (/listing) pages matching
           "items": [
             {
               "id": "newsletter-image",
-              "image": "omar-m39kb1xmj0u-unsplash",
+              "image": "tulum-hotel",
               "alt": "Wooden beachfront hut with white curtains and ocean view"
             },
             {
@@ -385,7 +385,7 @@ Complete visual layouts for Home (/) and ListingDetail (/listing) pages matching
           "items": [
             {
               "id": "hero-image",
-              "image": "barney-goodman-7ww-b-hpc2w-unsplash",
+              "image": "egypt-full-view",
               "alt": "Tropical pool deck with ocean view at Al-Bahr Desert Oasis"
             },
             {
@@ -544,7 +544,7 @@ Complete visual layouts for Home (/) and ListingDetail (/listing) pages matching
             },
             {
               "id": "design-culture-image",
-              "image": "azzedine-rouichi-rdjrpfetdcg-unsplash",
+              "image": "detail-culture",
               "alt": "Rustic wooden cabin interior with cast iron stove"
             },
             {

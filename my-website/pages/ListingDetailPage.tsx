@@ -1,4 +1,4 @@
-// ds-page-plan: docs/plans/pages/AtelierHotels.md 280af987b4ed5d5a63bd79912e0278b92f46967c225068db15cbd7759b34e985
+// ds-page-plan: docs/plans/pages/AtelierHotels.md b3082277e22ebe6a177c246b7a75c56735408b7a6108454af9032bc3970bf676
 import { useState, useEffect, useRef } from "react";
 import { Button } from "@/components/Button";
 import { Card } from "@/components/Card";

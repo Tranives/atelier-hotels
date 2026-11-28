@@ -23,6 +23,8 @@
   letter-spacing: calc(var(--spacing) * 1.2);
   color: var(--color-text);
   white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
 }
 
 .ds-navigation__actions {
@@ -183,10 +185,10 @@
 .ds-navigation--category-filter {
   width: 100%;
   max-width: calc(var(--spacing) * 343.25);
-  min-height: calc(var(--spacing) * 20);
+  height: 74px;
   justify-content: center;
   border-bottom: var(--border-width-thin) solid var(--color-border);
-  padding: calc(var(--spacing) * 3) 0;
+  padding: 0;
 }
 
 .ds-navigation__categories {
@@ -202,10 +204,11 @@
   align-items: center;
   flex: 1;
   height: 100%;
+  min-width: 1px;
 }
 
 .ds-navigation__category-divider {
-  width: calc(var(--spacing) * 0.5);
+  width: 4px;
   height: calc(var(--spacing) * 10);
   background: var(--color-border);
   flex: none;
@@ -217,7 +220,7 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: calc(var(--spacing) * 2);
+  gap: 9px;
   flex: 1;
   background: none;
   border: none;
@@ -225,6 +228,7 @@
   padding: 0 calc(var(--spacing) * 5);
   color: var(--color-text);
   position: relative;
+  height: 100%;
 }
 
 .ds-navigation__category-item::after {
@@ -233,7 +237,7 @@
   bottom: 0;
   left: calc(var(--spacing) * 5);
   right: calc(var(--spacing) * 5);
-  height: calc(var(--spacing) * 0.5);
+  height: 2px;
   background: transparent;
   border-radius: var(--radius-sm);
 }
@@ -249,6 +253,68 @@
 .ds-navigation__category-label {
   font-family: "Inter", var(--font-sans);
   font-weight: var(--font-weight-medium);
-  font-size: var(--text-body-1);
+  font-size: 24px;
+  color: var(--color-text);
   white-space: nowrap;
+}
+
+/* Icon sizes per category (matching Figma) */
+.ds-navigation__icon--all {
+  width: 36px;
+  height: 36px;
+  stroke: var(--color-text);
+}
+
+.ds-navigation__icon--new-hotel {
+  width: 24px;
+  height: 30px;
+  stroke: var(--color-text);
+}
+
+.ds-navigation__icon--beach {
+  width: 39px;
+  height: 39px;
+  stroke: var(--color-text);
+}
+
+.ds-navigation__icon--mountain {
+  width: 32px;
+  height: 29px;
+  stroke: var(--color-text);
+}
+
+.ds-navigation__icon--family-friendly {
+  width: 32px;
+  height: 31px;
+  stroke: var(--color-text);
+}
+
+.ds-navigation__icon--city {
+  width: 36px;
+  height: 36px;
+  stroke: var(--color-text);
+}
+
+.ds-navigation__icon--pet {
+  width: 36px;
+  height: 36px;
+  stroke: var(--color-text);
+}
+
+.ds-navigation__icon--country-side {
+  width: 36px;
+  height: 36px;
+  stroke: var(--color-text);
+}
+
+.ds-navigation__icon--historical {
+  width: 36px;
+  height: 36px;
+  stroke: var(--color-text);
+}
+
+.ds-navigation__icon--artistic {
+  width: 36px;
+  height: 36px;
+  stroke: var(--color-text);
 }

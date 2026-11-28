@@ -95,7 +95,7 @@ export const Navigation = forwardRef<HTMLElement, NavigationProps>(function Navi
     <nav ref={ref} className={rootClass} data-testid="ds-navigation" data-variant={variant}>
       {variant === "main" && (
         <>
-          <span className="ds-navigation__brand">{brandName}</span>
+          <a href="/" className="ds-navigation__brand">{brandName}</a>
           <div className="ds-navigation__actions">
             <button type="button" className="ds-navigation__host-link" onClick={onBecomeHostClick}>
               Become a Host
@@ -169,7 +169,7 @@ export const Navigation = forwardRef<HTMLElement, NavigationProps>(function Navi
                 className={`ds-navigation__category-item${activeCategory === cat.key ? " ds-navigation__category-item--active" : ""}`}
                 onClick={() => onCategoryClick?.(cat.key)}
               >
-                <CategoryIcon name={cat.icon} size="md" />
+                <CategoryIcon name={cat.icon} size="md" className={`ds-navigation__icon--${cat.icon}`} />
                 <span className="ds-navigation__category-label">{cat.label}</span>
               </button>
             </div>

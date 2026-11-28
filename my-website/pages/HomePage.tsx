@@ -1,31 +1,31 @@
-// ds-page-plan: docs/plans/pages/AtelierHotels.md 280af987b4ed5d5a63bd79912e0278b92f46967c225068db15cbd7759b34e985
+// ds-page-plan: docs/plans/pages/AtelierHotels.md b3082277e22ebe6a177c246b7a75c56735408b7a6108454af9032bc3970bf676
 import { useState, useEffect, useRef } from "react";
 import { Button } from "@/components/Button";
 import { Card } from "@/components/Card";
-import { CategoryIcon } from "@/components/CategoryIcon";
 import { Link } from "@/components/Link";
-import { Navigation } from "@/components/Navigation";
+import { Navigation, type NavigationCategoryItem } from "@/components/Navigation";
+
+const categoriesPage1: NavigationCategoryItem[] = [
+  { key: "all", label: "All", icon: "all" },
+  { key: "new-hotel", label: "New Hotel", icon: "new-hotel" },
+  { key: "beach", label: "Beach", icon: "beach" },
+  { key: "mountain", label: "Mountain", icon: "mountain" },
+  { key: "family-friendly", label: "Family Friendly", icon: "family-friendly" },
+];
+
+const categoriesPage2: NavigationCategoryItem[] = [
+  { key: "pet", label: "Pet Friendly", icon: "pet" },
+  { key: "country-side", label: "Country Side", icon: "country-side" },
+  { key: "historical", label: "Historical", icon: "historical" },
+  { key: "city", label: "City", icon: "city" },
+  { key: "artistic", label: "Artistic", icon: "artistic" },
+];
+
 import { Search } from "@/components/Search";
 import { Text } from "@/components/Text";
 import { ThemeCard } from "@/components/ThemeCard";
 import { imageUrl } from "@/assets/images";
 import "./HomePage.css";
-
-const categoriesPage1 = [
-  { key: "all", label: "All", icon: "all" as const },
-  { key: "new-hotel", label: "New Hotel", icon: "new-hotel" as const },
-  { key: "beach", label: "Beach", icon: "beach" as const },
-  { key: "mountain", label: "Mountain", icon: "mountain" as const },
-  { key: "family-friendly", label: "Family Friendly", icon: "family-friendly" as const },
-];
-
-const categoriesPage2 = [
-  { key: "pet", label: "Pet Friendly", icon: "pet" as const },
-  { key: "country-side", label: "Country Side", icon: "country-side" as const },
-  { key: "historical", label: "Historical", icon: "historical" as const },
-  { key: "city", label: "City", icon: "city" as const },
-  { key: "artistic", label: "Artistic", icon: "artistic" as const },
-];
 
 const spotlightData: Record<string, { image: string; title: string; location: string; cards: { title: string; subtitle: string; dateRange: string; price: string; rating: number; reviewCount: number }[] }> = {
   egypt: {
@@ -38,21 +38,21 @@ const spotlightData: Record<string, { image: string; title: string; location: st
     ],
   },
   japan: {
-    image: "japan-hotel",
+    image: "japan-overview",
     title: "Naoshima Concrete Sea Sanctuary",
     location: "Higashiyama, Kyoto · Japan",
     cards: [
-      { title: "Zen Garden Onsen Suite", subtitle: "Private rock bath & tatami lounge", dateRange: "Dec 3 – 8", price: "$510 night", rating: 4.98, reviewCount: 164 },
-      { title: "Sea-View Minimalist Room", subtitle: "Floor-to-ceiling ocean panorama", dateRange: "Dec 3 – 8", price: "$480 night", rating: 4.95, reviewCount: 137 },
+      { title: "Tatami Tea Pavilion Suite", subtitle: "Private cedar bath & garden view", dateRange: "Nov 18 – 23", price: "$510 night", rating: 4.98, reviewCount: 164 },
+      { title: "Lantern Courtyard King Room", subtitle: "Shoji screens & private engawa porch", dateRange: "Nov 18 – 23", price: "$430 night", rating: 4.95, reviewCount: 112 },
     ],
   },
   switzerland: {
-    image: "switzerland-hotel",
+    image: "switzerland-overview",
     title: "Vals Thermal Stone Alpine Lodge",
     location: "Vals, Graubünden · Switzerland",
     cards: [
-      { title: "Alpine Stone Thermal Suite", subtitle: "Private hot spring & mountain view", dateRange: "Jan 15 – 20", price: "$560 night", rating: 4.97, reviewCount: 142 },
-      { title: "Glacier View Chalet Room", subtitle: "Panoramic alpine meadow outlook", dateRange: "Jan 15 – 20", price: "$520 night", rating: 4.94, reviewCount: 118 },
+      { title: "Alpine Valley Panoramic Suite", subtitle: "Private mountain balcony & thermal spa", dateRange: "Dec 05 – 10", price: "$560 night", rating: 4.97, reviewCount: 142 },
+      { title: "Timber Hearth Chalet Loft", subtitle: "Cast-iron stove & pine forest view", dateRange: "Dec 05 – 10", price: "$450 night", rating: 4.94, reviewCount: 89 },
     ],
   },
 };
@@ -82,7 +82,7 @@ export default function HomePage() {
       {/* ── Transparent Overlaid Top Header ── */}
       <header className="page-Home__top-header">
         <div className="page-Home__top-header-inner">
-          <span className="page-Home__brand">ATELIER HOTELS</span>
+          <a href="/" className="page-Home__brand">ATELIER HOTELS</a>
           <div className="page-Home__top-actions">
             <button className="page-Home__host-btn">Become a Host</button>
             <button className="page-Home__icon-btn" aria-label="Language">
@@ -150,28 +150,34 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Category Filter Bar — Full Width ── */}
-      <section className="page-Home__categories" data-section="categories">
-        <div className="page-Home__cat-items-full">
-          {currentCategories.map((cat) => (
-            <button
-              key={cat.key}
-              className={`page-Home__cat-item${activeCategory === cat.key ? " page-Home__cat-item--active" : ""}`}
-              onClick={() => setActiveCategory(cat.key)}
-            >
-              <CategoryIcon name={cat.icon} size="lg" decorative={true} />
-              <span>{cat.label}</span>
-            </button>
-          ))}
-        </div>
+      {/* ── Category Filter Bar ── */}
+      <div className="page-Home__cat-bar">
         <button
-          className={`page-Home__cat-arrow${categoryPage === 2 ? " page-Home__cat-arrow--hidden" : ""}`}
+          className={`page-Home__cat-arrow page-Home__cat-arrow--left${categoryPage === 1 ? " page-Home__cat-arrow--hidden" : ""}`}
+          onClick={() => setCategoryPage(1)}
+          aria-label="Previous categories"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M15 6L9 12L15 18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+          </svg>
+        </button>
+        <Navigation
+          variant="category-filter"
+          categories={currentCategories}
+          activeCategory={activeCategory}
+          onCategoryClick={setActiveCategory}
+          className="page-Home__categories"
+        />
+        <button
+          className={`page-Home__cat-arrow page-Home__cat-arrow--right${categoryPage === 2 ? " page-Home__cat-arrow--hidden" : ""}`}
           onClick={() => setCategoryPage(2)}
           aria-label="Next categories"
         >
-          &gt;
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M9 6L15 12L9 18" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+          </svg>
         </button>
-      </section>
+      </div>
 
       {/* ── Editorial Spotlight — Match Figma ── */}
       <section className="page-Home__spotlight" data-section="spotlight">
@@ -184,8 +190,8 @@ export default function HomePage() {
             />
             <div className="page-Home__spotlight-feature-text">
               <span className="page-Home__spotlight-label">Curated Collection</span>
-              <h3 className="page-Home__spotlight-title">Al-Bahr Desert Oasis &amp; Pool Suites</h3>
-              <p className="page-Home__spotlight-subtitle">Sahl Hasheesh, Red Sea · Egypt</p>
+              <h3 className="page-Home__spotlight-title">{spotlight.title}</h3>
+              <p className="page-Home__spotlight-subtitle">{spotlight.location}</p>
             </div>
           </a>
           <div className="page-Home__spotlight-sidebar">
@@ -208,10 +214,10 @@ export default function HomePage() {
                   <div className="page-Home__suite-card">
                     <div className="page-Home__suite-card-image">
                       <img
-                        src={imageUrl(i === 0 ? "egypt-room" : "eygpt-room-02") ?? ""}
+                        src={imageUrl(i === 0 ? (activeCountry === "egypt" ? "egypt-room" : activeCountry === "japan" ? "japan-hotel" : "switzerland-hotel") : (activeCountry === "egypt" ? "eygpt-room-02" : activeCountry === "japan" ? "japan-hotel-02" : "switzerland-hotel-02")) ?? ""}
                         alt={card.title}
                       />
-                      <span className="page-Home__suite-badge">{i === 0 ? "Editor's Pick" : "Oceanfront"}</span>
+                      <span className="page-Home__suite-badge">{i === 0 ? "Editor's Pick" : (activeCountry === "egypt" ? "Oceanfront" : activeCountry === "japan" ? "Heritage" : "Alpine Retreat")}</span>
                       <button className="page-Home__suite-heart" aria-label="Add to wishlist">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
                           <path d="M7 3C4.239 3 2 5.216 2 7.95C2 10.157 2.875 15.395 11.488 20.69C11.6423 20.7839 11.8194 20.8335 12 20.8335C12.1806 20.8335 12.3577 20.7839 12.512 20.69C21.125 15.395 22 10.157 22 7.95C22 5.216 19.761 3 17 3C14.239 3 12 6 12 6C12 6 9.761 3 7 3Z" fill="#222" fillOpacity="0.3" stroke="white" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
@@ -227,15 +233,20 @@ export default function HomePage() {
                     <div className="page-Home__suite-card-content">
                       <div className="page-Home__suite-card-header">
                         <h4 className="page-Home__suite-card-title">{card.title}</h4>
-                        <span className="page-Home__suite-rating">★ {card.rating.toFixed(2)} ({card.reviewCount})</span>
+                        <span className="page-Home__suite-rating">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="#222">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                          </svg>
+                          {card.rating.toFixed(2)} ({card.reviewCount})
+                        </span>
                       </div>
                       <p className="page-Home__suite-card-subtitle">{card.subtitle}</p>
-                      <p className="page-Home__suite-card-bed">1 king bed</p>
+                      <p className="page-Home__suite-card-bed">{i === 0 ? (activeCountry === "japan" ? "2 traditional futons" : "1 king bed") : (activeCountry === "japan" ? "1 king bed" : activeCountry === "switzerland" ? "1 queen bed" : "1 king bed")}</p>
                       <p className="page-Home__suite-card-dates">{card.dateRange}</p>
                       <p className="page-Home__suite-card-price">
-                        <span className="page-Home__suite-price-original">$520</span>
-                        <span className="page-Home__suite-price-current">$460</span>
-                        <span className="page-Home__suite-price-unit">night · $2,300 total</span>
+                        <span className="page-Home__suite-price-original">{i === 0 ? (activeCountry === "egypt" ? "$520" : activeCountry === "japan" ? "$580" : "$640") : (activeCountry === "egypt" ? "$440" : activeCountry === "japan" ? "$490" : "$520")}</span>
+                        <span className="page-Home__suite-price-current">{card.price.split(" ")[0]}</span>
+                        <span className="page-Home__suite-price-unit">night · {i === 0 ? (activeCountry === "egypt" ? "$2,300" : activeCountry === "japan" ? "$2,550" : "$2,800") : (activeCountry === "egypt" ? "$1,950" : activeCountry === "japan" ? "$2,150" : "$2,250")} total</span>
                       </p>
                     </div>
                   </div>
@@ -271,7 +282,7 @@ export default function HomePage() {
             <Text as="h2" variant="title">Join the Atelier Circle</Text>
             <Text as="p" variant="body">Receive weekly architectural inspiration, private member offers, and early access to our newest curated sanctuaries.</Text>
           </div>
-          <Button variant="secondary" size="small">Register</Button>
+          <button className="page-Home__newsletter-register">Register</button>
         </div>
       </section>
 

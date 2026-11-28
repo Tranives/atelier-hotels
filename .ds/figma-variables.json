@@ -2,7 +2,7 @@
   "$comment": "scripts/figma-tokens.mjs 가 Figma MCP 로 가져온 변수. 손으로 고치지 말고 다시 가져온다. 우리 쪽 정의는 .ds/source.json.",
   "schema_version": "1.0",
   "file_key": "Ynmq1VOvQbzdeHBGMW0btS",
-  "imported_at": "2026-11-26T13:00:01.260Z",
+  "imported_at": "2026-11-28T15:33:21.233Z",
   "nodes": [
     "245:3518",
     "238:2153",
@@ -11,7 +11,8 @@
     "238:2461",
     "238:2517",
     "238:2383",
-    "370:2956"
+    "370:2956",
+    "396:5083"
   ],
   "collections": [
     {
