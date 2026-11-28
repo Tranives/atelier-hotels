@@ -29,7 +29,7 @@ const categoriesPage2 = [
 
 const spotlightData: Record<string, { image: string; title: string; location: string; cards: { title: string; subtitle: string; dateRange: string; price: string; rating: number; reviewCount: number }[] }> = {
   egypt: {
-    image: "barney-goodman-7ww-b-hpc2w-unsplash",
+    image: "egypt-full-view",
     title: "Al-Bahr Desert Oasis & Pool Suites",
     location: "Sahl Hasheesh, Red Sea · Egypt",
     cards: [
@@ -38,7 +38,7 @@ const spotlightData: Record<string, { image: string; title: string; location: st
     ],
   },
   japan: {
-    image: "filiz-elaerts-58apueld3ec-unsplash",
+    image: "japan-hotel",
     title: "Naoshima Concrete Sea Sanctuary",
     location: "Higashiyama, Kyoto · Japan",
     cards: [
@@ -47,7 +47,7 @@ const spotlightData: Record<string, { image: string; title: string; location: st
     ],
   },
   switzerland: {
-    image: "linus-mimietz-p3uwyaujtqo-unsplash",
+    image: "switzerland-hotel",
     title: "Vals Thermal Stone Alpine Lodge",
     location: "Vals, Graubünden · Switzerland",
     cards: [
@@ -114,7 +114,7 @@ export default function HomePage() {
       <section ref={heroRef} className="page-Home__hero" data-section="hero">
         <img
           className="page-Home__hero-image"
-          src={imageUrl("visualsofdana-t5pl6cien-i-unsplash") ?? ""}
+          src={imageUrl("home-top") ?? ""}
           alt="Aerial tropical wooden deck with infinity pool overlooking turquoise ocean"
         />
         <div className="page-Home__hero-overlay" />
@@ -208,7 +208,7 @@ export default function HomePage() {
                   <div className="page-Home__suite-card">
                     <div className="page-Home__suite-card-image">
                       <img
-                        src={imageUrl(i === 0 ? "chris-curry-zdfd9a3wjww-unsplash" : "anna-keibalo-bd0vqe09sn0-unsplash") ?? ""}
+                        src={imageUrl(i === 0 ? "egypt-room" : "eygpt-room-02") ?? ""}
                         alt={card.title}
                       />
                       <span className="page-Home__suite-badge">{i === 0 ? "Editor's Pick" : "Oceanfront"}</span>
@@ -253,18 +253,18 @@ export default function HomePage() {
           <Text as="p" variant="body">Explore our architectural collection of meticulously vetted boutique hotels across 40+ iconic destinations — from Kyoto to Marrakech, Zurich to Tulum.</Text>
         </div>
         <div className="page-Home__theme-carousel">
-          <ThemeCard imageSrc={imageUrl("maria-orlova-b37mdypzdjm-unsplash") ?? ""} imageAlt="Terracotta corridor with arches and plants in Marrakech" subtitle="Marrakech, Morocco" title="Terracotta Sanctuary" linkText="View hotels in Marrakech" href="/listing" />
-          <ThemeCard imageSrc={imageUrl("valeriia-bugaiova-pphgehz1uk-unsplash") ?? ""} imageAlt="Dog wearing a bathrobe on a hotel bed" subtitle="Cotswolds, England" title="Paws & Pillows" linkText="View pet-friendly hotels" href="/listing" />
-          <ThemeCard imageSrc={imageUrl("joana-abreu-btkvezsopb4-unsplash") ?? ""} imageAlt="Candlelit brick-wall dessert table in Tuscany" subtitle="Tuscany, Italy" title="Culinary Estates" linkText="View hotels in Tuscany" href="/listing" />
-          <ThemeCard imageSrc={imageUrl("omar-m39kb1xmj0u-unsplash") ?? ""} imageAlt="Wooden beachfront hut with white curtains overlooking ocean" subtitle="Tulum, Mexico" title="Sea Gazing Retreats" linkText="View hotels in Tulum" href="/listing" />
-          <ThemeCard imageSrc={imageUrl("christian-vasile-syhzicz5ma-unsplash") ?? ""} imageAlt="Art Deco hotel exterior in Miami Beach" subtitle="Miami Beach, Florida" title="Art Deco Icons" linkText="View hotels in Miami" href="/listing" />
-          <ThemeCard imageSrc={imageUrl("hossein-soltanloo-5vcbre-btmk-unsplash") ?? ""} imageAlt="Turkish Mediterranean hotel exterior with flowers" subtitle="Istanbul, Turkey" title="Bosphorus Villas" linkText="View hotels in Istanbul" href="/listing" />
+          <ThemeCard imageSrc={imageUrl("marrakech-hotel") ?? ""} imageAlt="Terracotta corridor with arches and plants in Marrakech" subtitle="Marrakech, Morocco" title="Terracotta Sanctuary" linkText="View hotels in Marrakech" href="/listing" />
+          <ThemeCard imageSrc={imageUrl("pet-hotel") ?? ""} imageAlt="Dog wearing a bathrobe on a hotel bed" subtitle="Cotswolds, England" title="Paws & Pillows" linkText="View pet-friendly hotels" href="/listing" />
+          <ThemeCard imageSrc={imageUrl("tuscany-hotel") ?? ""} imageAlt="Candlelit brick-wall dessert table in Tuscany" subtitle="Tuscany, Italy" title="Culinary Estates" linkText="View hotels in Tuscany" href="/listing" />
+          <ThemeCard imageSrc={imageUrl("tulum-hotel") ?? ""} imageAlt="Wooden beachfront hut with white curtains overlooking ocean" subtitle="Tulum, Mexico" title="Sea Gazing Retreats" linkText="View hotels in Tulum" href="/listing" />
+          <ThemeCard imageSrc={imageUrl("miami-hotel") ?? ""} imageAlt="Art Deco hotel exterior in Miami Beach" subtitle="Miami Beach, Florida" title="Art Deco Icons" linkText="View hotels in Miami" href="/listing" />
+          <ThemeCard imageSrc={imageUrl("istanbul-hotel") ?? ""} imageAlt="Turkish Mediterranean hotel exterior with flowers" subtitle="Istanbul, Turkey" title="Bosphorus Villas" linkText="View hotels in Istanbul" href="/listing" />
         </div>
       </section>
 
       {/* ── Newsletter Banner ── */}
       <section className="page-Home__newsletter" data-section="newsletter">
-        <img className="page-Home__newsletter-image" src={imageUrl("omar-m39kb1xmj0u-unsplash") ?? ""} alt="Wooden beachfront hut with white curtains and ocean view" />
+        <img className="page-Home__newsletter-image" src={imageUrl("tulum-hotel") ?? ""} alt="Wooden beachfront hut with white curtains and ocean view" />
         <div className="page-Home__newsletter-overlay" />
         <div className="page-Home__newsletter-content">
           <div className="page-Home__newsletter-text">

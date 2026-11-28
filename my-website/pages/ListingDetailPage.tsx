@@ -57,7 +57,7 @@ export default function ListingDetailPage() {
       <section ref={heroRef} className="page-ListingDetail__hero" data-section="hero">
         <img
           className="page-ListingDetail__hero-image"
-          src={imageUrl("barney-goodman-7ww-b-hpc2w-unsplash")}
+          src={imageUrl("egypt-full-view")}
           alt="Tropical pool deck with ocean view at Al-Bahr Desert Oasis"
         />
         <div className="page-ListingDetail__hero-overlay" />
@@ -144,7 +144,7 @@ export default function ListingDetailPage() {
           <div className="page-ListingDetail__design-culture-layout">
             <img
               className="page-ListingDetail__design-culture-image"
-              src={imageUrl("azzedine-rouichi-rdjrpfetdcg-unsplash")}
+              src={imageUrl("detail-culture")}
               alt="Rustic wooden cabin interior with cast iron stove"
             />
             <div className="page-ListingDetail__design-culture-text">
