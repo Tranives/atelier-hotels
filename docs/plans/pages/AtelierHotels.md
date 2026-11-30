@@ -1,7 +1,7 @@
 ---
 kind: page
 site: AtelierHotels
-revision: 8
+revision: 9
 status: approved
 source_ref: my-docs/specs/plan.md; my-docs/inbox/Home-full.png; my-docs/inbox/Home-scrolled.png; my-docs/inbox/Detail-full.png; my-docs/inbox/Detail-top.jpeg; my-docs/inbox/Detail-sticky.jpeg; my-docs/inbox/category-next.png; my-docs/inbox/spotlight-japan.png.jpeg; my-docs/inbox/spotlight-switzerland.jpeg
 facts_complete: true
@@ -18,10 +18,10 @@ Complete visual layouts for Home (/) and ListingDetail (/listing) pages matching
   "locale": "en",
   "catalog": {
     "Navigation": {
-      "codeHash": "891b4e9b1f6f95936b8aad8acf5b7f95b1d94540114a27a788745f17c9239c7c",
-      "cssHash": "ee1b7b8be2f4c2b410a7ecdbb0288453436d5f3638ca5af2cc0b043933a81e6a",
+      "codeHash": "d91dba137d77e2b4775e34de2210ad5b48ec06a5f757a1a3e5f33d431873c5c8",
+      "cssHash": "987bbd655f7de96bf90b9c99f940cd2523115a612e34dcb8b46fe7eef51e6b7b",
       "dependencyHash": "14cc91641c52d237efbcb8b0d1157725156d9b166dd44fd956c6e3a9a0c3af7b",
-      "tokensHash": "3dddc4c0f7c2e362abc93428e13c0e6e8bb534e504eb82f1d5447a809e15a9d4"
+      "tokensHash": "daf581039e017d6056f31c19089046ad6c0bf6dd7a94bf852e46289b2cc639fd"
     },
     "Button": {
       "codeHash": "f31640edb7fa9bf74e98478c7e8e3314c8bf4dc14fbacc5e8e0b5051987f9566",

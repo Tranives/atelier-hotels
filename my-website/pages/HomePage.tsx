@@ -1,4 +1,4 @@
-// ds-page-plan: docs/plans/pages/AtelierHotels.md b3082277e22ebe6a177c246b7a75c56735408b7a6108454af9032bc3970bf676
+// ds-page-plan: docs/plans/pages/AtelierHotels.md 45c425545d1ac841d9c3cf75c4a219c5b5a4d41c070514ee71bf855d0564f77e
 import { useState, useEffect, useRef } from "react";
 import { Button } from "@/components/Button";
 import { Card } from "@/components/Card";
@@ -66,9 +66,7 @@ export default function HomePage() {
 
   useEffect(() => {
     const handleScroll = () => {
-      if (heroRef.current) {
-        setIsScrolled(window.scrollY > heroRef.current.offsetHeight - 80);
-      }
+      setIsScrolled(window.scrollY > 120);
     };
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
@@ -80,7 +78,7 @@ export default function HomePage() {
   return (
     <main className="page-Home">
       {/* ── Transparent Overlaid Top Header ── */}
-      <header className="page-Home__top-header">
+      <header className={`page-Home__top-header${isScrolled ? " page-Home__top-header--hidden" : ""}`}>
         <div className="page-Home__top-header-inner">
           <a href="/" className="page-Home__brand">ATELIER HOTELS</a>
           <div className="page-Home__top-actions">
@@ -110,6 +108,56 @@ export default function HomePage() {
         </div>
       </header>
 
+      {/* ── Sticky Header (appears on scroll) ── */}
+      <header className={`page-Home__sticky-header${isScrolled ? " page-Home__sticky-header--visible" : ""}`}>
+        <div className="page-Home__sticky-header-inner">
+          <a href="/" className="page-Home__sticky-brand">ATELIER HOTELS</a>
+          <div className="page-Home__sticky-search">
+            <div className="page-Home__sticky-search-field">
+              <span className="page-Home__sticky-search-label">Anywhere</span>
+            </div>
+            <div className="page-Home__sticky-search-divider" />
+            <div className="page-Home__sticky-search-field">
+              <span className="page-Home__sticky-search-label">Any week</span>
+            </div>
+            <div className="page-Home__sticky-search-divider" />
+            <div className="page-Home__sticky-search-field">
+              <span className="page-Home__sticky-search-label">Add guests</span>
+            </div>
+            <button className="page-Home__sticky-search-btn" aria-label="Search">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                <circle cx="7" cy="7" r="5" stroke="#FFFFFF" strokeWidth="2"/>
+                <line x1="11" y1="11" x2="15" y2="15" stroke="#FFFFFF" strokeWidth="2"/>
+              </svg>
+            </button>
+          </div>
+          <div className="page-Home__sticky-actions">
+            <button className="page-Home__sticky-host-btn">Become a Host</button>
+            <button className="page-Home__sticky-icon-btn" aria-label="Language">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <circle cx="8" cy="8" r="7" stroke="currentColor" strokeWidth="1.5"/>
+                <ellipse cx="8" cy="8" rx="3" ry="7" stroke="currentColor" strokeWidth="1.5"/>
+                <line x1="1" y1="8" x2="15" y2="8" stroke="currentColor" strokeWidth="1.5"/>
+              </svg>
+            </button>
+            <button className="page-Home__sticky-user-pill" aria-label="User menu">
+              <svg width="14" height="10" viewBox="0 0 14 10" fill="none">
+                <line x1="0" y1="1" x2="14" y2="1" stroke="currentColor" strokeWidth="1.5"/>
+                <line x1="0" y1="5" x2="14" y2="5" stroke="currentColor" strokeWidth="1.5"/>
+                <line x1="0" y1="9" x2="14" y2="9" stroke="currentColor" strokeWidth="1.5"/>
+              </svg>
+              <span className="page-Home__avatar">
+                <svg viewBox="0 0 30 30" fill="none">
+                  <circle cx="15" cy="15" r="15" fill="#717171"/>
+                  <circle cx="15" cy="12" r="5" fill="#FFFFFF"/>
+                  <path d="M5 26c0-5.523 4.477-10 10-10s10 4.477 10 10" fill="#FFFFFF"/>
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+      </header>
+
       {/* ── Hero Section ── */}
       <section ref={heroRef} className="page-Home__hero" data-section="hero">
         <img
@@ -120,7 +168,7 @@ export default function HomePage() {
         <div className="page-Home__hero-overlay" />
         <div className="page-Home__hero-content">
           <Text as="h1" variant="title">Stay in the World's Most Architectural Boutique Hotels.</Text>
-          <div className="page-Home__search-pill">
+          <div className={`page-Home__search-pill${isScrolled ? " page-Home__search-pill--hidden" : ""}`}>
             <div className="page-Home__search-field">
               <span className="page-Home__search-label">Where</span>
               <input type="text" placeholder="Search destinations" className="page-Home__search-input" />
@@ -275,7 +323,7 @@ export default function HomePage() {
 
       {/* ── Newsletter Banner ── */}
       <section className="page-Home__newsletter" data-section="newsletter">
-        <img className="page-Home__newsletter-image" src={imageUrl("tulum-hotel") ?? ""} alt="Wooden beachfront hut with white curtains and ocean view" />
+        <img className="page-Home__newsletter-image" src={imageUrl("register") ?? ""} alt="Tropical palm leaves and woven rattan pendant lamp in a conservatory" />
         <div className="page-Home__newsletter-overlay" />
         <div className="page-Home__newsletter-content">
           <div className="page-Home__newsletter-text">
