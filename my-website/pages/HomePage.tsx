@@ -337,24 +337,48 @@ export default function HomePage() {
       {/* ── Inspiration ── */}
       <section className="page-Home__inspiration" data-section="inspiration">
         <div className="page-Home__container">
-          <Text as="h2" variant="title">Inspiration for future getaways</Text>
+          <h2 className="page-Home__inspiration-heading">Inspiration for future getaways</h2>
+          <div className="page-Home__inspiration-tabs">
+            {["Popular", "Arts & culture", "Beach", "Mountains", "Outdoors", "Things to do", "Travel tips & inspiration", "Airbnb-friendly apartments"].map((tab) => (
+              <button
+                key={tab}
+                className={`page-Home__inspiration-tab${tab === "Popular" ? " page-Home__inspiration-tab--active" : ""}`}
+              >
+                {tab}
+              </button>
+            ))}
+          </div>
           <div className="page-Home__inspiration-grid">
-            <Link variant="subtle" size="small" href="/listing">Washington / Apartment rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">West Palm Beach / Cottage rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Savannah / Villa rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Manhattan / Vacation rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Kansas City / Apartment rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Destin / House rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Amsterdam / Cabin rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">St. Petersburg / Vacation rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Milan / Condo rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Pocono Mountains / Monthly Rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Sacramento / Apartment rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Jersey City / House rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Broken Bow / Cottage rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Osaka / House rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Sarasota / House rentals</Link>
-            <Link variant="subtle-chevron" size="medium" hasIcon={true} href="/listing">Show more</Link>
+            {[
+              { city: "Washington", type: "Apartment rentals" },
+              { city: "West Palm Beach", type: "Cottage rentals" },
+              { city: "Savannah", type: "Villa rentals" },
+              { city: "Manhattan", type: "Vacation rentals" },
+              { city: "Kansas City", type: "Apartment rentals" },
+              { city: "Destin", type: "House rentals" },
+              { city: "Amsterdam", type: "Cabin rentals" },
+              { city: "St. Petersburg", type: "Vacation rentals" },
+              { city: "Las Vegas", type: "House rentals" },
+              { city: "Cartagena", type: "Villa rentals" },
+              { city: "Milan", type: "Condo rentals" },
+              { city: "Pocono Mountains", type: "Monthly Rentals" },
+              { city: "Sacramento", type: "Apartment rentals" },
+              { city: "Jersey City", type: "House rentals" },
+              { city: "Broken Bow", type: "Cottage rentals" },
+              { city: "Osaka", type: "House rentals" },
+              { city: "Sarasota", type: "House rentals" },
+            ].map((item) => (
+              <div key={item.city} className="page-Home__inspiration-item">
+                <a className="page-Home__inspiration-item-city" href="/listing">{item.city}</a>
+                <span className="page-Home__inspiration-item-type">{item.type}</span>
+              </div>
+            ))}
+            <button className="page-Home__inspiration-show-more">
+              Show more
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M3 4.5L6 7.5L9 4.5" stroke="#141414" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </button>
           </div>
         </div>
       </section>
@@ -401,10 +425,43 @@ export default function HomePage() {
             </div>
           </div>
           <div className="page-Home__footer-bottom">
-            <Text as="p" variant="body-sm" tone="secondary">© 2026 Airbnb, Inc. · Privacy · Terms · Your Privacy Choices</Text>
+            <p className="page-Home__footer-bottom-text">
+              © 2026 Airbnb, Inc. · Privacy · Terms · Your Privacy Choices
+              <svg width="26" height="12" viewBox="0 0 26 12" fill="none">
+                <rect width="26" height="12" rx="6" fill="#0066FF"/>
+                <path d="M7 6L11 10L19 3" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </p>
             <div className="page-Home__footer-locale">
-              <Link variant="legal" size="small" href="#">English (US)</Link>
-              <Link variant="legal" size="small" href="#">₩ KRW</Link>
+              <a className="page-Home__footer-locale-item" href="#">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <circle cx="8" cy="8" r="7" stroke="#141414" strokeWidth="1.5"/>
+                  <ellipse cx="8" cy="8" rx="3" ry="7" stroke="#141414" strokeWidth="1.5"/>
+                  <line x1="1" y1="8" x2="15" y2="8" stroke="#141414" strokeWidth="1.5"/>
+                </svg>
+                English (US)
+              </a>
+              <a className="page-Home__footer-locale-item" href="#">₩ KRW</a>
+              <div className="page-Home__footer-social">
+                <a href="#" aria-label="Facebook">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <circle cx="9" cy="9" r="9" fill="#141414"/>
+                    <path d="M11 9H10V13H8.5V9H7.5V7.5H8.5V6.5C8.5 5.12 9.38 4.5 10.5 4.5H11.5V6H10.75C10.2 6 10 6.2 10 6.75V7.5H11.5L11 9Z" fill="#FFFFFF"/>
+                  </svg>
+                </a>
+                <a href="#" aria-label="X">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <path d="M4 4L14 14M14 4L4 14" stroke="#141414" strokeWidth="1.5" strokeLinecap="round"/>
+                  </svg>
+                </a>
+                <a href="#" aria-label="Instagram">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <rect x="2" y="2" width="14" height="14" rx="4" stroke="#141414" strokeWidth="1.5"/>
+                    <circle cx="9" cy="9" r="3.5" stroke="#141414" strokeWidth="1.5"/>
+                    <circle cx="13.5" cy="4.5" r="1" fill="#141414"/>
+                  </svg>
+                </a>
+              </div>
             </div>
           </div>
         </div>

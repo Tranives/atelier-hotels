@@ -82,7 +82,7 @@ export default function ListingDetailPage() {
                 <line x1="0" y1="5" x2="14" y2="5" stroke="currentColor" strokeWidth="1.5"/>
                 <line x1="0" y1="9" x2="14" y2="9" stroke="currentColor" strokeWidth="1.5"/>
               </svg>
-              <span style={{width:28,height:28,borderRadius:"50%",background:"#717171",display:"flex",alignItems:"center",justifyContent:"center",overflow:"hidden"}}>
+              <span className="page-ListingDetail__header-user-avatar">
                 <svg width="16" height="16" viewBox="0 0 30 30" fill="none">
                   <circle cx="15" cy="12" r="5" fill="#FFFFFF"/>
                   <path d="M5 26c0-5.523 4.477-10 10-10s10 4.477 10 10" fill="#FFFFFF"/>
@@ -146,7 +146,7 @@ export default function ListingDetailPage() {
               <line x1="0" y1="5" x2="14" y2="5" stroke="currentColor" strokeWidth="1.5"/>
               <line x1="0" y1="9" x2="14" y2="9" stroke="currentColor" strokeWidth="1.5"/>
             </svg>
-            <span style={{width:28,height:28,borderRadius:"50%",background:"#717171",display:"flex",alignItems:"center",justifyContent:"center",overflow:"hidden"}}>
+            <span className="page-ListingDetail__sticky-user-avatar">
               <svg width="16" height="16" viewBox="0 0 30 30" fill="none">
                 <circle cx="15" cy="12" r="5" fill="#FFFFFF"/>
                 <path d="M5 26c0-5.523 4.477-10 10-10s10 4.477 10 10" fill="#FFFFFF"/>
@@ -281,8 +281,17 @@ export default function ListingDetailPage() {
                   <li>Sahl Hasheesh Marina Pier (1.5km)</li>
                   <li>Private Chauffeur Transfer available</li>
                 </ul>
-                <h4 style={{marginTop:24}}>Basic Information</h4>
-                <p>Check-in: 15:00 · Check-out: 12:00<br />Number of rooms: 68</p>
+                <div className="page-ListingDetail__fact-sheet-basic">
+                  <h4>Basic Information</h4>
+                  <ul>
+                    <li>Check-in: 15:00</li>
+                    <li>Check-out: 12:00</li>
+                    <li>Number of rooms: 68</li>
+                  </ul>
+                  <div className="page-ListingDetail__fact-sheet-show-more">
+                    <Link variant="subtle-chevron" size="medium" hasIcon={true} href="/listing">Show more</Link>
+                  </div>
+                </div>
               </div>
               <div className="page-ListingDetail__fact-sheet-col">
                 <h4>Hotel Policies</h4>
@@ -294,7 +303,6 @@ export default function ListingDetailPage() {
                 </ul>
               </div>
             </div>
-            <Link variant="subtle-chevron" size="medium" hasIcon={true} href="/listing">Show more</Link>
           </section>
 
           {/* Section 4: Design & Culture */}
@@ -302,14 +310,16 @@ export default function ListingDetailPage() {
             <h2 className="page-ListingDetail__section-title">Design &amp; Culture</h2>
             <div className="page-ListingDetail__design-layout">
               <div>
-                <p className="page-ListingDetail__design-left-label">Studio Al-Bahr</p>
+                <p className="page-ListingDetail__design-left-label">Studio Al-Noor</p>
                 <img className="page-ListingDetail__design-left-img" src={imageUrl("detail-culture") ?? ""} alt="Twilight pool at Al-Bahr Desert Oasis" />
               </div>
-              <div>
-                <p className="page-ListingDetail__design-right-label">Design Philosophy</p>
+              <div className="page-ListingDetail__design-right-col">
+                <p className="page-ListingDetail__design-right-label">Tariq El-Masry</p>
                 <h3 className="page-ListingDetail__design-right-heading">Sunlit desert modernism meets coastal tranquility.</h3>
                 <p className="page-ListingDetail__design-right-body">Minimalist, airy, and grounded in coastal heritage, the hotel's design uses warm natural textures and shaded archways to create an unhurried sanctuary. Open-air courtyards frame shifting twilight reflections across the water, while guest suites incorporate hand-carved limestone, woven palm-leaf screens, aged cedar wood, and brushed bronze accents — celebrating Egyptian craftsmanship and sustainable desert architecture.</p>
-                <button className="page-ListingDetail__design-right-more">Show more ›</button>
+                <div className="page-ListingDetail__design-right-more-wrap">
+                  <Link variant="subtle-chevron" size="medium" hasIcon={true} href="/listing">Show more</Link>
+                </div>
               </div>
             </div>
           </section>
@@ -318,35 +328,59 @@ export default function ListingDetailPage() {
 
       {/* ── Inspiration ── */}
       <section className="page-ListingDetail__inspiration">
-        <div className="page-ListingDetail__inspiration-inner">
-          <h2 className="page-ListingDetail__section-title">Inspiration for future getaways</h2>
+        <div className="page-ListingDetail__container">
+          <h2 className="page-ListingDetail__inspiration-heading">Inspiration for future getaways</h2>
+          <div className="page-ListingDetail__inspiration-tabs">
+            {["Popular", "Arts & culture", "Beach", "Mountains", "Outdoors", "Things to do", "Travel tips & inspiration", "Airbnb-friendly apartments"].map((tab) => (
+              <button
+                key={tab}
+                className={`page-ListingDetail__inspiration-tab${tab === "Popular" ? " page-ListingDetail__inspiration-tab--active" : ""}`}
+              >
+                {tab}
+              </button>
+            ))}
+          </div>
           <div className="page-ListingDetail__inspiration-grid">
-            <Link variant="subtle" size="small" href="/listing">Washington / Apartment rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">West Palm Beach / Cottage rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Savannah / Villa rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Manhattan / Vacation rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Kansas City / Apartment rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Destin / House rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Amsterdam / Cabin rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">St. Petersburg / Vacation rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Milan / Condo rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Pocono Mountains / Monthly Rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Sacramento / Apartment rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Jersey City / House rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Broken Bow / Cottage rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Osaka / House rentals</Link>
-            <Link variant="subtle" size="small" href="/listing">Sarasota / House rentals</Link>
-            <Link variant="subtle-chevron" size="medium" hasIcon={true} href="/listing">Show more</Link>
+            {[
+              { city: "Washington", type: "Apartment rentals" },
+              { city: "West Palm Beach", type: "Cottage rentals" },
+              { city: "Savannah", type: "Villa rentals" },
+              { city: "Manhattan", type: "Vacation rentals" },
+              { city: "Kansas City", type: "Apartment rentals" },
+              { city: "Destin", type: "House rentals" },
+              { city: "Amsterdam", type: "Cabin rentals" },
+              { city: "St. Petersburg", type: "Vacation rentals" },
+              { city: "Las Vegas", type: "House rentals" },
+              { city: "Cartagena", type: "Villa rentals" },
+              { city: "Milan", type: "Condo rentals" },
+              { city: "Pocono Mountains", type: "Monthly Rentals" },
+              { city: "Sacramento", type: "Apartment rentals" },
+              { city: "Jersey City", type: "House rentals" },
+              { city: "Broken Bow", type: "Cottage rentals" },
+              { city: "Osaka", type: "House rentals" },
+              { city: "Sarasota", type: "House rentals" },
+            ].map((item) => (
+              <div key={item.city} className="page-ListingDetail__inspiration-item">
+                <a className="page-ListingDetail__inspiration-item-city" href="/listing">{item.city}</a>
+                <span className="page-ListingDetail__inspiration-item-type">{item.type}</span>
+              </div>
+            ))}
+            <button className="page-ListingDetail__inspiration-show-more">
+              Show more
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M3 4.5L6 7.5L9 4.5" stroke="#141414" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </button>
           </div>
         </div>
       </section>
 
       {/* ── Footer ── */}
       <footer className="page-ListingDetail__footer">
-        <div className="page-ListingDetail__footer-inner">
+        <div className="page-ListingDetail__container">
           <div className="page-ListingDetail__footer-columns">
             <div className="page-ListingDetail__footer-column">
-              <h4>Support</h4>
+              <Text as="h3" variant="body-sm">Support</Text>
               <Link variant="legal" size="small" href="#">Help Center</Link>
               <Link variant="legal" size="small" href="#">Get help with a safety issue</Link>
               <Link variant="legal" size="small" href="#">AirCover</Link>
@@ -357,7 +391,7 @@ export default function ListingDetailPage() {
               <Link variant="legal" size="small" href="#">Report neighborhood concern</Link>
             </div>
             <div className="page-ListingDetail__footer-column">
-              <h4>Hosting</h4>
+              <Text as="h3" variant="body-sm">Hosting</Text>
               <Link variant="legal" size="small" href="#">Airbnb your home</Link>
               <Link variant="legal" size="small" href="#">Airbnb your hotel</Link>
               <Link variant="legal" size="small" href="#">Airbnb your experience</Link>
@@ -373,7 +407,7 @@ export default function ListingDetailPage() {
               <Link variant="legal" size="small" href="#">Refer a host</Link>
             </div>
             <div className="page-ListingDetail__footer-column">
-              <h4>Airbnb</h4>
+              <Text as="h3" variant="body-sm">Airbnb</Text>
               <Link variant="legal" size="small" href="#">2026 Summer Release</Link>
               <Link variant="legal" size="small" href="#">Newsroom</Link>
               <Link variant="legal" size="small" href="#">Careers</Link>
@@ -383,10 +417,43 @@ export default function ListingDetailPage() {
             </div>
           </div>
           <div className="page-ListingDetail__footer-bottom">
-            <p>© 2026 Airbnb, Inc. · Privacy · Terms · Your Privacy Choices</p>
+            <p className="page-ListingDetail__footer-bottom-text">
+              © 2026 Airbnb, Inc. · Privacy · Terms · Your Privacy Choices
+              <svg width="26" height="12" viewBox="0 0 26 12" fill="none">
+                <rect width="26" height="12" rx="6" fill="#0066FF"/>
+                <path d="M7 6L11 10L19 3" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </p>
             <div className="page-ListingDetail__footer-locale">
-              <Link variant="legal" size="small" href="#">English (US)</Link>
-              <Link variant="legal" size="small" href="#">₩ KRW</Link>
+              <a className="page-ListingDetail__footer-locale-item" href="#">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <circle cx="8" cy="8" r="7" stroke="#141414" strokeWidth="1.5"/>
+                  <ellipse cx="8" cy="8" rx="3" ry="7" stroke="#141414" strokeWidth="1.5"/>
+                  <line x1="1" y1="8" x2="15" y2="8" stroke="#141414" strokeWidth="1.5"/>
+                </svg>
+                English (US)
+              </a>
+              <a className="page-ListingDetail__footer-locale-item" href="#">₩ KRW</a>
+              <div className="page-ListingDetail__footer-social">
+                <a href="#" aria-label="Facebook">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <circle cx="9" cy="9" r="9" fill="#141414"/>
+                    <path d="M11 9H10V13H8.5V9H7.5V7.5H8.5V6.5C8.5 5.12 9.38 4.5 10.5 4.5H11.5V6H10.75C10.2 6 10 6.2 10 6.75V7.5H11.5L11 9Z" fill="#FFFFFF"/>
+                  </svg>
+                </a>
+                <a href="#" aria-label="X">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <path d="M4 4L14 14M14 4L4 14" stroke="#141414" strokeWidth="1.5" strokeLinecap="round"/>
+                  </svg>
+                </a>
+                <a href="#" aria-label="Instagram">
+                  <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                    <rect x="2" y="2" width="14" height="14" rx="4" stroke="#141414" strokeWidth="1.5"/>
+                    <circle cx="9" cy="9" r="3.5" stroke="#141414" strokeWidth="1.5"/>
+                    <circle cx="13.5" cy="4.5" r="1" fill="#141414"/>
+                  </svg>
+                </a>
+              </div>
             </div>
           </div>
         </div>
