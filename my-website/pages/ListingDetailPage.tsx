@@ -53,42 +53,45 @@ export default function ListingDetailPage() {
 
         {/* Transparent Header */}
         <header className="page-ListingDetail__header">
-          <a href="/" className="page-ListingDetail__header-brand">ATELIER HOTELS</a>
-          <div className="page-ListingDetail__header-search">
-            <span className="page-ListingDetail__header-search-field">Anywhere</span>
-            <div className="page-ListingDetail__header-search-divider" />
-            <span className="page-ListingDetail__header-search-field">Any week</span>
-            <div className="page-ListingDetail__header-search-divider" />
-            <span className="page-ListingDetail__header-search-field">Add guests</span>
-            <button className="page-ListingDetail__header-search-btn" aria-label="Search">
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
-                <circle cx="7" cy="7" r="5" stroke="#FFFFFF" strokeWidth="2"/>
-                <line x1="11" y1="11" x2="15" y2="15" stroke="#FFFFFF" strokeWidth="2"/>
-              </svg>
-            </button>
-          </div>
-          <div className="page-ListingDetail__header-actions">
-            <button className="page-ListingDetail__header-host-btn">Become a Host</button>
-            <button className="page-ListingDetail__header-icon-btn" aria-label="Language">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <circle cx="8" cy="8" r="7" stroke="currentColor" strokeWidth="1.5"/>
-                <ellipse cx="8" cy="8" rx="3" ry="7" stroke="currentColor" strokeWidth="1.5"/>
-                <line x1="1" y1="8" x2="15" y2="8" stroke="currentColor" strokeWidth="1.5"/>
-              </svg>
-            </button>
-            <button className="page-ListingDetail__header-user-pill" aria-label="User menu">
-              <svg width="14" height="10" viewBox="0 0 14 10" fill="none">
-                <line x1="0" y1="1" x2="14" y2="1" stroke="currentColor" strokeWidth="1.5"/>
-                <line x1="0" y1="5" x2="14" y2="5" stroke="currentColor" strokeWidth="1.5"/>
-                <line x1="0" y1="9" x2="14" y2="9" stroke="currentColor" strokeWidth="1.5"/>
-              </svg>
-              <span className="page-ListingDetail__header-user-avatar">
-                <svg width="16" height="16" viewBox="0 0 30 30" fill="none">
-                  <circle cx="15" cy="12" r="5" fill="#FFFFFF"/>
-                  <path d="M5 26c0-5.523 4.477-10 10-10s10 4.477 10 10" fill="#FFFFFF"/>
+          <div className="page-ListingDetail__header-inner">
+            <a href="/" className="page-ListingDetail__header-brand">ATELIER HOTELS</a>
+            <div className="page-ListingDetail__header-search">
+              <span className="page-ListingDetail__header-search-field">Anywhere</span>
+              <div className="page-ListingDetail__header-search-divider" />
+              <span className="page-ListingDetail__header-search-field">Any week</span>
+              <div className="page-ListingDetail__header-search-divider" />
+              <span className="page-ListingDetail__header-search-field">Add guests</span>
+              <button className="page-ListingDetail__header-search-btn" aria-label="Search">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                  <circle cx="7" cy="7" r="5" stroke="#FFFFFF" strokeWidth="2"/>
+                  <line x1="11" y1="11" x2="15" y2="15" stroke="#FFFFFF" strokeWidth="2"/>
                 </svg>
-              </span>
-            </button>
+              </button>
+            </div>
+            <div className="page-ListingDetail__header-actions">
+              <button className="page-ListingDetail__header-host-btn">Become a Host</button>
+              <button className="page-ListingDetail__header-icon-btn" aria-label="Language">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                  <circle cx="8" cy="8" r="7" stroke="currentColor" strokeWidth="1.5"/>
+                  <ellipse cx="8" cy="8" rx="3" ry="7" stroke="currentColor" strokeWidth="1.5"/>
+                  <line x1="1" y1="8" x2="15" y2="8" stroke="currentColor" strokeWidth="1.5"/>
+                </svg>
+              </button>
+              <button className="page-ListingDetail__header-user-pill" aria-label="User menu">
+                <svg width="14" height="10" viewBox="0 0 14 10" fill="none">
+                  <line x1="0" y1="1" x2="14" y2="1" stroke="currentColor" strokeWidth="1.5"/>
+                  <line x1="0" y1="5" x2="14" y2="5" stroke="currentColor" strokeWidth="1.5"/>
+                  <line x1="0" y1="9" x2="14" y2="9" stroke="currentColor" strokeWidth="1.5"/>
+                </svg>
+                <span className="page-ListingDetail__header-user-avatar">
+                  <svg viewBox="0 0 30 30" fill="none">
+                    <circle cx="15" cy="15" r="15" fill="#717171"/>
+                    <circle cx="15" cy="12" r="5" fill="#FFFFFF"/>
+                    <path d="M5 26c0-5.523 4.477-10 10-10s10 4.477 10 10" fill="#FFFFFF"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
           </div>
         </header>
 
@@ -117,42 +120,45 @@ export default function ListingDetailPage() {
 
       {/* ── Sticky Header (appears on scroll) ── */}
       <header className={`page-ListingDetail__sticky-header${isScrolled ? " page-ListingDetail__sticky-header--visible" : ""}`}>
-        <a href="/" className="page-ListingDetail__sticky-brand">ATELIER HOTELS</a>
-        <div className="page-ListingDetail__sticky-search">
-          <span className="page-ListingDetail__sticky-search-field">Anywhere</span>
-          <div className="page-ListingDetail__sticky-search-divider" />
-          <span className="page-ListingDetail__sticky-search-field">Any week</span>
-          <div className="page-ListingDetail__sticky-search-divider" />
-          <span className="page-ListingDetail__sticky-search-field">Add guests</span>
-          <button className="page-ListingDetail__sticky-search-btn" aria-label="Search">
-            <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
-              <circle cx="7" cy="7" r="5" stroke="#FFFFFF" strokeWidth="2"/>
-              <line x1="11" y1="11" x2="15" y2="15" stroke="#FFFFFF" strokeWidth="2"/>
-            </svg>
-          </button>
-        </div>
-        <div className="page-ListingDetail__sticky-actions">
-          <button className="page-ListingDetail__sticky-host-btn">Become a Host</button>
-          <button className="page-ListingDetail__sticky-icon-btn" aria-label="Language">
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-              <circle cx="8" cy="8" r="7" stroke="currentColor" strokeWidth="1.5"/>
-              <ellipse cx="8" cy="8" rx="3" ry="7" stroke="currentColor" strokeWidth="1.5"/>
-              <line x1="1" y1="8" x2="15" y2="8" stroke="currentColor" strokeWidth="1.5"/>
-            </svg>
-          </button>
-          <button className="page-ListingDetail__sticky-user-pill" aria-label="User menu">
-            <svg width="14" height="10" viewBox="0 0 14 10" fill="none">
-              <line x1="0" y1="1" x2="14" y2="1" stroke="currentColor" strokeWidth="1.5"/>
-              <line x1="0" y1="5" x2="14" y2="5" stroke="currentColor" strokeWidth="1.5"/>
-              <line x1="0" y1="9" x2="14" y2="9" stroke="currentColor" strokeWidth="1.5"/>
-            </svg>
-            <span className="page-ListingDetail__sticky-user-avatar">
-              <svg width="16" height="16" viewBox="0 0 30 30" fill="none">
-                <circle cx="15" cy="12" r="5" fill="#FFFFFF"/>
-                <path d="M5 26c0-5.523 4.477-10 10-10s10 4.477 10 10" fill="#FFFFFF"/>
+        <div className="page-ListingDetail__sticky-header-inner">
+          <a href="/" className="page-ListingDetail__sticky-brand">ATELIER HOTELS</a>
+          <div className="page-ListingDetail__sticky-search">
+            <span className="page-ListingDetail__sticky-search-field">Anywhere</span>
+            <div className="page-ListingDetail__sticky-search-divider" />
+            <span className="page-ListingDetail__sticky-search-field">Any week</span>
+            <div className="page-ListingDetail__sticky-search-divider" />
+            <span className="page-ListingDetail__sticky-search-field">Add guests</span>
+            <button className="page-ListingDetail__sticky-search-btn" aria-label="Search">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                <circle cx="7" cy="7" r="5" stroke="#FFFFFF" strokeWidth="2"/>
+                <line x1="11" y1="11" x2="15" y2="15" stroke="#FFFFFF" strokeWidth="2"/>
               </svg>
-            </span>
-          </button>
+            </button>
+          </div>
+          <div className="page-ListingDetail__sticky-actions">
+            <button className="page-ListingDetail__sticky-host-btn">Become a Host</button>
+            <button className="page-ListingDetail__sticky-icon-btn" aria-label="Language">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <circle cx="8" cy="8" r="7" stroke="currentColor" strokeWidth="1.5"/>
+                <ellipse cx="8" cy="8" rx="3" ry="7" stroke="currentColor" strokeWidth="1.5"/>
+                <line x1="1" y1="8" x2="15" y2="8" stroke="currentColor" strokeWidth="1.5"/>
+              </svg>
+            </button>
+            <button className="page-ListingDetail__sticky-user-pill" aria-label="User menu">
+              <svg width="14" height="10" viewBox="0 0 14 10" fill="none">
+                <line x1="0" y1="1" x2="14" y2="1" stroke="currentColor" strokeWidth="1.5"/>
+                <line x1="0" y1="5" x2="14" y2="5" stroke="currentColor" strokeWidth="1.5"/>
+                <line x1="0" y1="9" x2="14" y2="9" stroke="currentColor" strokeWidth="1.5"/>
+              </svg>
+              <span className="page-ListingDetail__sticky-user-avatar">
+                <svg viewBox="0 0 30 30" fill="none">
+                  <circle cx="15" cy="15" r="15" fill="#717171"/>
+                  <circle cx="15" cy="12" r="5" fill="#FFFFFF"/>
+                  <path d="M5 26c0-5.523 4.477-10 10-10s10 4.477 10 10" fill="#FFFFFF"/>
+                </svg>
+              </span>
+            </button>
+          </div>
         </div>
       </header>
 
