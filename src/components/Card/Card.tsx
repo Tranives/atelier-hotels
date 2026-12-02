@@ -2,9 +2,10 @@ import { forwardRef } from "react";
 import type { HTMLAttributes, ReactNode } from "react";
 import { Button } from "../Button";
 import { Link } from "../Link";
+import { ThemeCard } from "../ThemeCard/ThemeCard";
 import "./Card.css";
 
-export type CardVariant = "default" | "discount" | "map" | "sleep" | "reservation" | "reservation-confirmation";
+export type CardVariant = "default" | "discount" | "map" | "sleep" | "reservation" | "reservation-confirmation" | "theme";
 
 export interface PriceBreakdownRow {
   label: string;
@@ -40,6 +41,9 @@ export interface CardProps extends HTMLAttributes<HTMLDivElement> {
   checkInDate?: string;
   checkOutDate?: string;
   guests?: string;
+  // Theme variant props
+  linkText?: string;
+  href?: string;
   children?: ReactNode;
 }
 
@@ -71,6 +75,8 @@ export const Card = forwardRef<HTMLDivElement, CardProps>(function Card(
     checkInDate,
     checkOutDate,
     guests,
+    linkText,
+    href,
     className,
     children,
     ...rest
@@ -118,6 +124,23 @@ export const Card = forwardRef<HTMLDivElement, CardProps>(function Card(
   const effectivePrice = price ?? (variant === "reservation" ? "$440" : undefined);
   const effectiveOriginalPrice = originalPrice ?? (variant === "reservation" ? "$500" : undefined);
   const effectiveHasDiscount = hasDiscount || variant === "reservation";
+
+  // Theme variant — delegates to ThemeCard layout
+  if (variant === "theme") {
+    const defaultThemeImage = "https://images.unsplash.com/photo-1548013146-72479768bada?w=646&h=978&fit=crop";
+    return (
+      <ThemeCard
+        ref={ref}
+        className={className}
+        imageSrc={imageSrc || defaultThemeImage}
+        subtitle={subtitle ?? "Explore destination"}
+        title={title}
+        linkText={linkText ?? "View details"}
+        href={href ?? "#"}
+        {...rest}
+      />
+    );
+  }
 
   // Reservation variants have different structure
   if (variant === "reservation" || variant === "reservation-confirmation") {

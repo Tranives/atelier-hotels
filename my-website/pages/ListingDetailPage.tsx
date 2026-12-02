@@ -1,6 +1,5 @@
 // ds-page-plan: docs/plans/pages/AtelierHotels.md 45c425545d1ac841d9c3cf75c4a219c5b5a4d41c070514ee71bf855d0564f77e
 import { useState, useEffect, useRef } from "react";
-import { Card } from "@/components/Card";
 import { Link } from "@/components/Link";
 import { Text } from "@/components/Text";
 import { imageUrl } from "@/assets/images";

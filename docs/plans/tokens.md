@@ -1,7 +1,7 @@
 ---
 kind: tokens
-revision: 4
-status: approved
+revision: 5
+status: review-required
 source_url: https://www.figma.com/design/Ynmq1VOvQbzdeHBGMW0btS/Airbnb-UI-Kit--Community-?node-id=245-3518&m=dev
 palette_hash: fd1847ce5c53ac49b69b8e5cc2602fda88a2151e2e4063eb327cf665b8df19db
 content_hash: dae45718aa74b56c79e64a1ce4c3b457d2c5f4abdd1cc4736b4f40d39241ceb5
@@ -37,7 +37,7 @@ Question the student decided (one bundled choice, asked in chat):
 | 역할 | 학생 primitive | 가져온 Figma 노드 번호 (예: 0:1) | 원시 값 | 근거 |
 |---|---|---|---|---|
 | bg | shade-01 | 245:3518 | #FFFFFF | Figma group "Shades" is labelled "Colors used for backgrounds, text, dividers, etc."; Shade 01 is the pure white of that group, so it is the page background. AI proposal. |
-| surface | neutral-01 | 245:3518 | #F7F7F7 | Lightest swatch of the "Neutrals" group, labelled for backgrounds too; panels, inputs and secondary sections sit one visible step away from the white page without inventing a color. AI proposal. |
+| surface | neutral-01 | 245:3518 | #F9F7F4 | Lightest swatch of the "Neutrals" group, labelled for backgrounds too; panels, inputs and secondary sections sit one visible step away from the white page without inventing a color. Updated to match HomePage and ListingDetailPage warm off-white background. AI proposal. |
 | surface-raised | shade-01 | 245:3518 | #FFFFFF | Deliberate reuse of shade-01: menus, popovers and modals come back to white and are separated by --shadow-md / --shadow-lg, because the palette has no third background color. AI proposal. |
 | border | neutral-03 | 245:3518 | #DDDDDD | "Neutrals" is labelled for dividers; Neutral 03 is the mid-light step of that ramp, the usual hairline for card and input outlines. AI proposal. |
 | border-input | neutral-04 | 245:3518 | #D3D3D3 | One step darker than the default border; used for interactive input containers (expanded search bar) that need a visible but not strong outline. AI proposal. |

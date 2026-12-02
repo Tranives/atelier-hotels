@@ -26,6 +26,8 @@ const meta = {
   )],
   args: {
     variant: "main",
+    categories: defaultCategories,
+    activeCategory: "all",
     onBecomeHostClick: fn(),
     onLanguageClick: fn(),
     onSearchClick: fn(),
@@ -143,6 +145,53 @@ export const CategoryFilter: Story = {
     expect(beachBtn).toBeTruthy();
     beachBtn.click();
     await expect(args.onCategoryClick).toHaveBeenCalledWith("beach");
+  },
+};
+
+export const CategoryFilterHover: Story = {
+  args: {
+    variant: "category-filter",
+    categories: defaultCategories,
+    activeCategory: "all",
+  },
+  render: (args) => (
+    <div style={{ padding: "20px" }}>
+      <Navigation {...args} />
+      <p style={{ marginTop: "16px", fontSize: "14px", color: "#666" }}>
+        Hover over an <strong>unselected</strong> item → black icon/text + light-grey underline below the label.
+        Hover over the <strong>selected</strong> item ("All") → stays black with solid black underline (never turns grey).
+      </p>
+    </div>
+  ),
+  parameters: {
+    docs: {
+      description: {
+        story: "Category filter hover behavior: unselected items get a light-grey (#D6D1C9) underline below the label; selected items keep their solid black underline even on hover.",
+      },
+    },
+  },
+};
+
+export const CategoryFilterSelected: Story = {
+  args: {
+    variant: "category-filter",
+    categories: defaultCategories,
+    activeCategory: "beach",
+  },
+  render: (args) => (
+    <div style={{ padding: "20px" }}>
+      <Navigation {...args} />
+      <p style={{ marginTop: "16px", fontSize: "14px", color: "#666" }}>
+        "Beach" is selected — bold black label, dark icon, solid black underline sits directly below the text.
+      </p>
+    </div>
+  ),
+  parameters: {
+    docs: {
+      description: {
+        story: "Category filter with 'Beach' selected. The active item has a bold black label, dark icon, and solid black underline positioned directly below the text label.",
+      },
+    },
   },
 };
 

@@ -55,6 +55,7 @@
 }
 
 /* Focus states — border around text */
+.ds-link--subtle.ds-link--small:focus,
 .ds-link--subtle.ds-link--small:focus-visible {
   border: calc(var(--border-width-thin) * 1.5) solid var(--color-text);
   border-radius: var(--radius-sm);
@@ -63,7 +64,9 @@
   text-decoration: none !important;
 }
 
+.ds-link--subtle.ds-link--medium:focus,
 .ds-link--subtle.ds-link--medium:focus-visible,
+.ds-link--subtle-chevron:focus,
 .ds-link--subtle-chevron:focus-visible {
   border: var(--border-width-thick) solid var(--color-text);
   border-radius: var(--radius-sm);
@@ -72,6 +75,7 @@
   text-decoration: none !important;
 }
 
+.ds-link--underlined:focus,
 .ds-link--underlined:focus-visible {
   border: var(--border-width-thick) solid var(--color-text);
   border-radius: var(--radius-sm);
@@ -79,6 +83,7 @@
   outline: none;
 }
 
+.ds-link--legal:focus,
 .ds-link--legal:focus-visible {
   border: var(--border-width-thick) solid var(--color-info);
   border-radius: calc(var(--radius-sm) / 2);

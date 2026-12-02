@@ -1,7 +1,6 @@
 // ds-page-plan: docs/plans/pages/AtelierHotels.md 45c425545d1ac841d9c3cf75c4a219c5b5a4d41c070514ee71bf855d0564f77e
 import { useState, useEffect, useRef } from "react";
 import { Button } from "@/components/Button";
-import { Card } from "@/components/Card";
 import { Link } from "@/components/Link";
 import { Navigation, type NavigationCategoryItem } from "@/components/Navigation";
 
@@ -400,7 +399,7 @@ export default function HomePage() {
             </div>
             <div className="page-Home__footer-column">
               <Text as="h3" variant="body-sm">Hosting</Text>
-              <Link variant="legal" size="small" href="#">Airbnb your home</Link>
+              <Link variant="legal" size="small" href="#">Partner with Atelier</Link>
               <Link variant="legal" size="small" href="#">Airbnb your hotel</Link>
               <Link variant="legal" size="small" href="#">Airbnb your experience</Link>
               <Link variant="legal" size="small" href="#">Airbnb your service</Link>
@@ -409,13 +408,13 @@ export default function HomePage() {
               <Link variant="legal" size="small" href="#">Hosting resources</Link>
               <Link variant="legal" size="small" href="#">Community Center</Link>
               <Link variant="legal" size="small" href="#">Hosting responsibly</Link>
-              <Link variant="legal" size="small" href="#">Airbnb-friendly apartments</Link>
+              <Link variant="legal" size="small" href="#">Atelier-friendly residences</Link>
               <Link variant="legal" size="small" href="#">Join a free hosting class</Link>
               <Link variant="legal" size="small" href="#">Find a co-host</Link>
               <Link variant="legal" size="small" href="#">Refer a host</Link>
             </div>
             <div className="page-Home__footer-column">
-              <Text as="h3" variant="body-sm">Airbnb</Text>
+              <Text as="h3" variant="body-sm">Atelier Hotels</Text>
               <Link variant="legal" size="small" href="#">2026 Summer Release</Link>
               <Link variant="legal" size="small" href="#">Newsroom</Link>
               <Link variant="legal" size="small" href="#">Careers</Link>
@@ -426,7 +425,7 @@ export default function HomePage() {
           </div>
           <div className="page-Home__footer-bottom">
             <p className="page-Home__footer-bottom-text">
-              © 2026 Airbnb, Inc. · Privacy · Terms · Your Privacy Choices
+              © 2026 Atelier Hotels, Inc. · Privacy · Terms · Your Privacy Choices
               <svg width="26" height="12" viewBox="0 0 26 12" fill="none">
                 <rect width="26" height="12" rx="6" fill="#0066FF"/>
                 <path d="M7 6L11 10L19 3" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>

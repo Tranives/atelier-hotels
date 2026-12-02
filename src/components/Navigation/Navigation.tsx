@@ -10,6 +10,14 @@ export interface NavigationCategoryItem {
 
 export type NavigationVariant = "main" | "compact-search" | "expanded-search" | "category-filter";
 
+const DEFAULT_CATEGORIES: NavigationCategoryItem[] = [
+  { key: "all", label: "All", icon: "all" },
+  { key: "new-hotel", label: "New Hotel", icon: "new-hotel" },
+  { key: "beach", label: "Beach", icon: "beach" },
+  { key: "mountain", label: "Mountain", icon: "mountain" },
+  { key: "family-friendly", label: "Family Friendly", icon: "family-friendly" },
+];
+
 export interface NavigationProps {
   variant?: NavigationVariant;
   brandName?: string;
@@ -90,6 +98,7 @@ export const Navigation = forwardRef<HTMLElement, NavigationProps>(function Navi
   ref,
 ) {
   const rootClass = `ds-navigation ds-navigation--${variant}${className ? ` ${className}` : ""}`;
+  const effectiveCategories = variant === "category-filter" && categories.length === 0 ? DEFAULT_CATEGORIES : categories;
 
   return (
     <nav ref={ref} className={rootClass} data-testid="ds-navigation" data-variant={variant}>
@@ -161,7 +170,7 @@ export const Navigation = forwardRef<HTMLElement, NavigationProps>(function Navi
 
       {variant === "category-filter" && (
         <div className="ds-navigation__categories">
-          {categories.map((cat, i) => (
+          {effectiveCategories.map((cat, i) => (
             <div key={cat.key} className="ds-navigation__category-item-wrap">
               {i > 0 && <span className="ds-navigation__category-divider" />}
               <button

@@ -1,6 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { expect, userEvent, within } from "@storybook/test";
 import { Card } from "./Card";
+import { ThemeCard } from "../ThemeCard/ThemeCard";
 
 const FIGMA_URL =
   "https://www.figma.com/design/Ynmq1VOvQbzdeHBGMW0btS/Airbnb-UI-Kit--Community-?node-id=238-2378";
@@ -23,7 +24,7 @@ const meta = {
     rating: 4.91,
   },
   argTypes: {
-    variant: { control: "inline-radio", options: ["default", "discount", "map", "sleep", "reservation", "reservation-confirmation"] },
+    variant: { control: "inline-radio", options: ["default", "discount", "map", "sleep", "reservation", "reservation-confirmation", "theme"] },
     showSuperhostBadge: { control: "boolean" },
     showCloseButton: { control: "boolean" },
     hasDiscount: { control: "boolean" },
@@ -155,6 +156,52 @@ export const ReservationConfirmationCard: Story = {
   args: reservationConfirmationArgs,
 };
 
+/** Theme Card — vertical editorial card with image zoom on hover, used on Home and Listing Detail pages */
+export const ThemeCardStory: Story = {
+  name: "Theme Card",
+  render: () => (
+    <ThemeCard
+      imageSrc="https://images.unsplash.com/photo-1548013146-72479768bada?w=646&h=978&fit=crop"
+      subtitle="Marrakech, Morocco"
+      title="Terracotta Sanctuary"
+      linkText="View hotels in Marrakech"
+      href="#"
+    />
+  ),
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    const card = canvas.getByTestId("ds-theme-card");
+    await expect(card).toBeInTheDocument();
+    const link = card.querySelector("a");
+    if (link) {
+      await userEvent.tab();
+      await expect(link).toHaveFocus();
+    }
+  },
+};
+
+/** Theme Card Hover — shows the smooth image zoom (scale 1.04) on hover */
+export const ThemeCardHover: Story = {
+  name: "Theme Card Hover",
+  render: () => (
+    <ThemeCard
+      imageSrc="https://images.unsplash.com/photo-1548013146-72479768bada?w=646&h=978&fit=crop"
+      subtitle="Marrakech, Morocco"
+      title="Terracotta Sanctuary"
+      linkText="View hotels in Marrakech"
+      href="#"
+    />
+  ),
+  parameters: {
+    pseudo: { hover: true },
+    docs: {
+      description: {
+        story: "Hover state showing the smooth image zoom transition (scale 1.04, 0.35s ease).",
+      },
+    },
+  },
+};
+
 /** Figma 238:2378 + 238:2383 + 238:2420 — Card variants: 6 columns. */
 export const Matrix: Story = {
   parameters: { controls: { disable: true } },
@@ -234,6 +281,13 @@ export const Matrix: Story = {
         ]}
         totalLabel="Total (USD)"
         totalPrice="$2,400"
+      />
+      <ThemeCard
+        imageSrc="https://images.unsplash.com/photo-1548013146-72479768bada?w=646&h=978&fit=crop"
+        subtitle="Marrakech, Morocco"
+        title="Terracotta Sanctuary"
+        linkText="View hotels in Marrakech"
+        href="#"
       />
     </div>
   ),

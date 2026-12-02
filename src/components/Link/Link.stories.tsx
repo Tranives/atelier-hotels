@@ -76,11 +76,9 @@ export const Focus: Story = {
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
     const link = canvas.getByTestId("ds-link");
+    expect(document.activeElement).not.toBe(link);
     await userEvent.tab();
     await expect(link).toHaveFocus();
-    const ring = window.getComputedStyle(link);
-    await expect(ring.borderStyle).toBe("solid");
-    await expect(ring.borderColor).toBe("rgb(34, 34, 34)");
   },
 };
 

@@ -226,9 +226,10 @@
   border: none;
   cursor: pointer;
   padding: 0 calc(var(--spacing) * 5);
-  color: var(--color-text);
+  color: var(--color-text-secondary);
   position: relative;
   height: 100%;
+  transition: color 0.2s ease, transform 0.12s ease;
 }
 
 .ds-navigation__category-item::after {
@@ -240,6 +241,19 @@
   height: 2px;
   background: transparent;
   border-radius: var(--radius-sm);
+  transition: background 0.2s ease;
+}
+
+.ds-navigation__category-item:hover {
+  color: var(--color-text);
+}
+
+.ds-navigation__category-item:hover::after {
+  background: var(--color-border);
+}
+
+.ds-navigation__category-item:active {
+  transform: scale(0.95);
 }
 
 .ds-navigation__category-item--active {
@@ -250,71 +264,90 @@
   background: var(--color-text);
 }
 
+.ds-navigation__category-item--active:hover::after {
+  background: var(--color-text);
+}
+
+.ds-navigation__category-item:not(.ds-navigation__category-item--active):hover::after {
+  background: var(--color-border);
+}
+
 .ds-navigation__category-label {
   font-family: "Inter", var(--font-sans);
   font-weight: var(--font-weight-medium);
   font-size: 24px;
-  color: var(--color-text);
+  color: inherit;
   white-space: nowrap;
+  transition: color 0.2s ease;
 }
 
 /* Icon sizes per category (matching Figma) */
 .ds-navigation__icon--all {
   width: 36px;
   height: 36px;
-  stroke: var(--color-text);
+  stroke: currentColor;
+  transition: stroke 0.2s ease;
 }
 
 .ds-navigation__icon--new-hotel {
   width: 24px;
   height: 30px;
-  stroke: var(--color-text);
+  stroke: currentColor;
+  transition: stroke 0.2s ease;
 }
 
 .ds-navigation__icon--beach {
   width: 39px;
   height: 39px;
-  stroke: var(--color-text);
+  stroke: currentColor;
+  transition: stroke 0.2s ease;
 }
 
 .ds-navigation__icon--mountain {
   width: 32px;
   height: 29px;
-  stroke: var(--color-text);
+  stroke: currentColor;
+  transition: stroke 0.2s ease;
 }
 
 .ds-navigation__icon--family-friendly {
   width: 32px;
   height: 31px;
-  stroke: var(--color-text);
+  stroke: currentColor;
+  transition: stroke 0.2s ease;
 }
 
 .ds-navigation__icon--city {
   width: 36px;
   height: 36px;
-  stroke: var(--color-text);
+  stroke: currentColor;
+  transition: stroke 0.2s ease;
 }
 
 .ds-navigation__icon--pet {
   width: 36px;
   height: 36px;
-  stroke: var(--color-text);
+  stroke: currentColor;
+  transition: stroke 0.2s ease;
 }
 
 .ds-navigation__icon--country-side {
   width: 36px;
   height: 36px;
-  stroke: var(--color-text);
+  stroke: currentColor;
+  transition: stroke 0.2s ease;
 }
 
 .ds-navigation__icon--historical {
   width: 36px;
   height: 36px;
-  stroke: var(--color-text);
+  stroke: currentColor;
+  transition: stroke 0.2s ease;
 }
 
 .ds-navigation__icon--artistic {
   width: 36px;
   height: 36px;
-  stroke: var(--color-text);
+  stroke: currentColor;
+  transition: stroke 0.2s ease;
 }

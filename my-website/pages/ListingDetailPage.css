@@ -4,6 +4,11 @@
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+html, body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
 body {
   font-family: var(--font-sans);
   color: #141414;
@@ -428,12 +433,16 @@ body {
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
-.page-ListingDetail__overview-card { display: flex; flex-direction: column; }
+.page-ListingDetail__overview-card { display: flex; flex-direction: column; overflow: hidden; }
 .page-ListingDetail__overview-card-img {
   width: 100%;
   aspect-ratio: 3/4;
   object-fit: cover;
   margin-bottom: 16px;
+  transition: transform 0.35s ease;
+}
+.page-ListingDetail__overview-card:hover .page-ListingDetail__overview-card-img {
+  transform: scale(1.04);
 }
 .page-ListingDetail__overview-card-category {
   font-size: 13px;
@@ -483,6 +492,10 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 0.35s ease;
+}
+.page-ListingDetail__room-card-img-wrap:hover .page-ListingDetail__room-card-img {
+  transform: scale(1.04);
 }
 .page-ListingDetail__room-card-badge {
   position: absolute;
@@ -828,33 +841,54 @@ body {
 .page-ListingDetail__footer-social a:hover { opacity: 0.7; }
 
 /* ── Responsive ── */
-@media (max-width: 1024px) {
+@media (max-width: 1100px) {
   .page-ListingDetail__header { padding: 20px 40px; }
+  .page-ListingDetail__sticky-header { padding: 16px 40px; }
   .page-ListingDetail__hero-content { left: 40px; }
   .page-ListingDetail__hero-nav { left: 40px; }
   .page-ListingDetail__view-images-btn { right: 40px; }
-  .page-ListingDetail__layout { padding: 48px 40px; grid-template-columns: 1fr; }
-  .page-ListingDetail__sidebar { position: relative; top: auto; }
+  .page-ListingDetail__layout { padding: 48px 40px; }
+  .page-ListingDetail__container { padding: 0 40px; }
+  .page-ListingDetail__section-title { font-size: clamp(32px, 4.5vw, 56px); }
+}
+@media (max-width: 960px) {
+  .page-ListingDetail__layout { grid-template-columns: 1fr; padding: 32px 40px; }
+  .page-ListingDetail__sidebar { position: relative; top: auto; flex-direction: row; flex-wrap: wrap; gap: 12px; }
   .page-ListingDetail__sidebar-nav { flex-direction: row; flex-wrap: wrap; gap: 16px; }
-  .page-ListingDetail__overview-heading { font-size: 36px; }
+  .page-ListingDetail__sidebar-actions { flex-direction: row; gap: 12px; }
+  .page-ListingDetail__view-map-btn,
+  .page-ListingDetail__book-now-btn { width: auto; flex: 1; }
+  .page-ListingDetail__overview-heading { font-size: clamp(32px, 4.5vw, 48px); }
   .page-ListingDetail__overview-cards { grid-template-columns: repeat(2, 1fr); }
   .page-ListingDetail__rooms-grid { grid-template-columns: repeat(2, 1fr); }
-  .page-ListingDetail__fact-sheet-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 900px) {
+  .page-ListingDetail__fact-sheet-grid { grid-template-columns: 1fr; }
+  .page-ListingDetail__fact-sheet-col { border-right: none !important; padding: 0 !important; }
+  .page-ListingDetail__fact-sheet-col + .page-ListingDetail__fact-sheet-col {
+    border-top: 1px solid #D6D1C9;
+    padding-top: 24px !important;
+    margin-top: 24px !important;
+  }
   .page-ListingDetail__design-layout { grid-template-columns: 1fr; }
-  .page-ListingDetail__inspiration-grid { grid-template-columns: repeat(3, 1fr); }
-  .page-ListingDetail__footer-columns { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 768px) {
   .page-ListingDetail__hero { height: 400px; }
+  .page-ListingDetail__header { padding: 16px 20px; }
+  .page-ListingDetail__sticky-header { padding: 16px 20px; }
   .page-ListingDetail__hero-content { left: 20px; bottom: 32px; }
   .page-ListingDetail__hero-title { font-size: 28px; }
   .page-ListingDetail__hero-nav { left: 20px; bottom: 120px; }
   .page-ListingDetail__view-images-btn { right: 20px; bottom: 32px; }
-  .page-ListingDetail__layout { padding: 32px 20px; }
+  .page-ListingDetail__layout { padding: 24px 20px; }
+  .page-ListingDetail__container { padding: 0 20px; }
   .page-ListingDetail__overview-heading { font-size: 28px; }
   .page-ListingDetail__overview-cards { grid-template-columns: 1fr; }
   .page-ListingDetail__rooms-grid { grid-template-columns: 1fr; }
-  .page-ListingDetail__fact-sheet-grid { grid-template-columns: 1fr; }
+  .page-ListingDetail__inspiration-grid { grid-template-columns: repeat(2, 1fr); }
+  .page-ListingDetail__footer-columns { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
   .page-ListingDetail__inspiration-grid { grid-template-columns: repeat(2, 1fr); }
   .page-ListingDetail__footer-columns { grid-template-columns: 1fr; }
 }
