@@ -1,7 +1,7 @@
 {
   "level": "L2a",
-  "sourceHash": "09deced5ce3959bd",
-  "generatedAt": "2026-11-28T15:33:21.308Z",
+  "sourceHash": "b1eb09749e9abeaf",
+  "generatedAt": "2026-12-02T14:09:49.580Z",
   "ownership": {
     "tokenValue": "figma",
     "tokenName": "figma",
@@ -312,11 +312,6 @@
       "confidence": 1,
       "reason": "학생 Figma의 정확한 원시 색"
     },
-    "COLOR:neutral-01": {
-      "source": "declared",
-      "confidence": 1,
-      "reason": "학생 Figma의 정확한 원시 색"
-    },
     "COLOR:neutral-02": {
       "source": "declared",
       "confidence": 1,
@@ -333,6 +328,11 @@
       "reason": "학생 Figma의 정확한 원시 색"
     },
     "COLOR:var-sds-color-icon-default-default": {
+      "source": "declared",
+      "confidence": 1,
+      "reason": "학생 Figma의 정확한 원시 색"
+    },
+    "COLOR:neutral-01": {
       "source": "declared",
       "confidence": 1,
       "reason": "학생 Figma의 정확한 원시 색"

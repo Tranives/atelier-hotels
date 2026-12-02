@@ -64,7 +64,10 @@ body {
   letter-spacing: 3px;
   text-decoration: none;
   white-space: nowrap;
+  cursor: pointer;
+  transition: opacity 0.2s ease !important;
 }
+.page-Home__sticky-brand:hover { opacity: 0.55 !important; }
 .page-Home__sticky-search {
   display: flex;
   align-items: center;
@@ -74,6 +77,10 @@ body {
   padding: 8px 12px 8px 24px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.08);
   background: #FFFFFF;
+  transition: box-shadow 0.2s ease;
+}
+.page-Home__sticky-search:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12) !important;
 }
 .page-Home__sticky-search-field {
   font-size: 14px;
@@ -81,6 +88,11 @@ body {
   font-weight: 500;
   white-space: nowrap;
   padding: 4px 8px;
+  cursor: pointer;
+  transition: opacity 0.2s ease !important;
+}
+.page-Home__sticky-search-field:hover {
+  opacity: 0.55 !important;
 }
 .page-Home__sticky-search-divider {
   width: 1px;
@@ -97,11 +109,12 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  cursor: pointer;
+  cursor: pointer !important;
   flex-shrink: 0;
-  transition: background 0.2s;
+  transition: background-color 0.2s ease, filter 0.2s ease, transform 0.15s ease !important;
 }
-.page-Home__sticky-search-btn:hover { background: #E0314F; }
+.page-Home__sticky-search-btn:hover { background-color: #D70466 !important; filter: brightness(0.85) !important; }
+.page-Home__sticky-search-btn:active { transform: scale(0.96) !important; }
 .page-Home__sticky-actions {
   display: flex;
   align-items: center;
@@ -116,23 +129,25 @@ body {
   cursor: pointer;
   padding: 8px 12px;
   border-radius: 20px;
-  transition: background 0.2s;
+  transition: opacity 0.2s ease !important;
   white-space: nowrap;
 }
-.page-Home__sticky-host-btn:hover { background: rgba(0,0,0,0.05); }
+.page-Home__sticky-host-btn:hover { opacity: 0.55 !important; }
 .page-Home__sticky-icon-btn {
   background: none;
   border: none;
   color: #141414;
-  cursor: pointer;
+  cursor: pointer !important;
   padding: 8px;
-  border-radius: 50%;
-  display: flex;
+  border-radius: 50% !important;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.2s;
+  transition: background-color 0.2s ease !important;
 }
-.page-Home__sticky-icon-btn:hover { background: rgba(0,0,0,0.05); }
+.page-Home__sticky-icon-btn:hover { background-color: #EBEBEB !important; opacity: 1 !important; }
 .page-Home__sticky-user-pill {
   display: flex;
   align-items: center;
@@ -141,11 +156,11 @@ body {
   border: 1px solid #DDDDDD;
   border-radius: 24px;
   padding: 6px 12px 6px 14px;
-  cursor: pointer;
+  cursor: pointer !important;
   color: #141414;
-  transition: background 0.2s;
+  transition: opacity 0.2s ease !important;
 }
-.page-Home__sticky-user-pill:hover { background: #F5F5F5; }
+.page-Home__sticky-user-pill:hover { opacity: 0.6 !important; }
 .page-Home__top-header-inner {
   display: flex;
   justify-content: space-between;
@@ -173,22 +188,24 @@ body {
   cursor: pointer;
   padding: 8px 12px;
   border-radius: 20px;
-  transition: background 0.2s;
+  transition: opacity 0.2s ease !important;
 }
-.page-Home__host-btn:hover { background: rgba(255,255,255,0.1); }
+.page-Home__host-btn:hover { opacity: 0.55 !important; }
 .page-Home__icon-btn {
   background: none;
   border: none;
   color: #FFFFFF;
-  cursor: pointer;
+  cursor: pointer !important;
   padding: 8px;
-  border-radius: 50%;
-  display: flex;
+  border-radius: 50% !important;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.2s;
+  transition: background-color 0.2s ease !important;
 }
-.page-Home__icon-btn:hover { background: rgba(255,255,255,0.1); }
+.page-Home__icon-btn:hover { background-color: rgba(255, 255, 255, 0.18) !important; opacity: 1 !important; }
 .page-Home__user-pill {
   display: flex;
   align-items: center;
@@ -197,11 +214,11 @@ body {
   border: 1px solid rgba(255,255,255,0.3);
   border-radius: 24px;
   padding: 6px 12px 6px 14px;
-  cursor: pointer;
+  cursor: pointer !important;
   color: #FFFFFF;
-  transition: background 0.2s;
+  transition: opacity 0.2s ease !important;
 }
-.page-Home__user-pill:hover { background: rgba(255,255,255,0.25); }
+.page-Home__user-pill:hover { opacity: 0.6 !important; }
 .page-Home__avatar {
   width: 28px;
   height: 28px;
@@ -264,7 +281,8 @@ body {
   background: #FFFFFF;
   border: 1px solid #D3D3D3;
   border-radius: 500px;
-  padding: 6px 6px 6px 24px;
+  height: 66px !important;
+  padding: 8px 10px 8px 28px !important;
   box-shadow: 0 6px 24px rgba(0,0,0,0.15);
   max-width: 1151px;
   width: 100%;
@@ -280,27 +298,30 @@ body {
   flex-direction: column;
   flex: 1;
   min-width: 0;
-  padding: 14px 24px;
+  padding: 8px 20px;
 }
 .page-Home__search-label {
-  font-size: 12px;
-  font-weight: 590;
-  color: #222222;
+  font-size: 14px !important;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #141414;
   margin-bottom: 2px;
 }
 .page-Home__search-input {
   border: none;
   outline: none;
-  font-size: 14px;
+  font-size: 15px !important;
+  line-height: 1.3;
   color: #717171;
   background: transparent;
   width: 100%;
   font-family: inherit;
+  margin-top: 2px;
 }
 .page-Home__search-input::placeholder { color: #717171; }
 .page-Home__search-divider {
   width: 1px;
-  height: 25px;
+  height: 32px;
   background: #DDDDDD;
   flex-shrink: 0;
 }
@@ -314,11 +335,12 @@ body {
   width: 48px;
   height: 48px;
   flex-shrink: 0;
-  cursor: pointer;
-  transition: background 0.2s;
+  cursor: pointer !important;
+  transition: background-color 0.2s ease, filter 0.2s ease, transform 0.15s ease !important;
   padding: 0;
 }
-.page-Home__search-btn:hover { background: #E0314F; }
+.page-Home__search-btn:hover { background-color: #D70466 !important; filter: brightness(0.85) !important; }
+.page-Home__search-btn:active { transform: scale(0.96) !important; }
 
 /* ── Category Filter Bar (Navigation component + pagination arrows) ── */
 .page-Home__cat-bar {
@@ -658,7 +680,8 @@ body {
 /* Card typography overrides for curated section */
 .page-Home__theme-carousel .ds-theme-card__subtitle { font-size: 13px; }
 .page-Home__theme-carousel .ds-theme-card__title { font-size: 24px; font-weight: 700; line-height: 1.25; max-width: 180px; }
-.page-Home__theme-carousel .ds-theme-card__link { font-size: 14px; }
+.page-Home__theme-carousel .ds-theme-card__link { font-size: 14px; cursor: pointer !important; transition: opacity 0.2s ease !important; }
+.page-Home__theme-carousel .ds-theme-card__link:hover { opacity: 0.55 !important; }
 
 /* ── Newsletter Banner ── */
 .page-Home__newsletter {
@@ -762,6 +785,10 @@ body {
   display: flex;
   align-items: center;
   gap: 4px;
+  transition: opacity 0.2s ease;
+}
+.page-Home__inspiration-show-more:hover {
+  opacity: 0.65;
 }
 
 /* ── Footer ── */
@@ -770,8 +797,8 @@ body {
 .page-Home__footer-columns { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; padding-bottom: 32px; }
 .page-Home__footer-column { display: flex; flex-direction: column; gap: 16px; }
 .page-Home__footer-column .ds-text--body-sm { font-size: 14px; font-weight: 500; color: #222222; margin-bottom: 4px; }
-.page-Home__footer-column .ds-link--legal { font-size: 14px; color: #222222; text-decoration: none; }
-.page-Home__footer-column .ds-link--legal:hover { text-decoration: underline; }
+.page-Home__footer-column .ds-link--legal { font-size: 14px; color: #222222; text-decoration: none; cursor: pointer; transition: opacity 0.2s ease; }
+.page-Home__footer-column .ds-link--legal:hover { opacity: 0.65; }
 .page-Home__footer-bottom {
   display: flex;
   justify-content: space-between;
@@ -815,8 +842,9 @@ body {
   align-items: center;
   color: #141414;
   text-decoration: none;
+  transition: opacity 0.2s ease;
 }
-.page-Home__footer-social a:hover { opacity: 0.7; }
+.page-Home__footer-social a:hover { opacity: 0.65; }
 
 /* ── Responsive ── */
 @media (max-width: 1100px) {

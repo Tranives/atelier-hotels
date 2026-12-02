@@ -1,10 +1,10 @@
 ---
 kind: tokens
-revision: 5
-status: review-required
+revision: 7
+status: approved
 source_url: https://www.figma.com/design/Ynmq1VOvQbzdeHBGMW0btS/Airbnb-UI-Kit--Community-?node-id=245-3518&m=dev
-palette_hash: fd1847ce5c53ac49b69b8e5cc2602fda88a2151e2e4063eb327cf665b8df19db
-content_hash: dae45718aa74b56c79e64a1ce4c3b457d2c5f4abdd1cc4736b4f40d39241ceb5
+palette_hash: cb686b73a42594ad9d0f4948824083f51dddc2d3d7f88a6445b592eb82350054
+content_hash: 65bb046a1aec94d76b9f97f85f2d26cc7382d5957fee7907b91e4748ebcb7cca
 open_questions: 0
 ---
 # 학생 색 역할 제안
@@ -37,7 +37,7 @@ Question the student decided (one bundled choice, asked in chat):
 | 역할 | 학생 primitive | 가져온 Figma 노드 번호 (예: 0:1) | 원시 값 | 근거 |
 |---|---|---|---|---|
 | bg | shade-01 | 245:3518 | #FFFFFF | Figma group "Shades" is labelled "Colors used for backgrounds, text, dividers, etc."; Shade 01 is the pure white of that group, so it is the page background. AI proposal. |
-| surface | neutral-01 | 245:3518 | #F9F7F4 | Lightest swatch of the "Neutrals" group, labelled for backgrounds too; panels, inputs and secondary sections sit one visible step away from the white page without inventing a color. Updated to match HomePage and ListingDetailPage warm off-white background. AI proposal. |
+| surface | neutral-01 | 245:3518 | #FAF8F4 | Lightest swatch of the "Neutrals" group, labelled for backgrounds too; panels, inputs and secondary sections sit one visible step away from the white page without inventing a color. Updated in Figma to warm off-white. AI proposal. |
 | surface-raised | shade-01 | 245:3518 | #FFFFFF | Deliberate reuse of shade-01: menus, popovers and modals come back to white and are separated by --shadow-md / --shadow-lg, because the palette has no third background color. AI proposal. |
 | border | neutral-03 | 245:3518 | #DDDDDD | "Neutrals" is labelled for dividers; Neutral 03 is the mid-light step of that ramp, the usual hairline for card and input outlines. AI proposal. |
 | border-input | neutral-04 | 245:3518 | #D3D3D3 | One step darker than the default border; used for interactive input containers (expanded search bar) that need a visible but not strong outline. AI proposal. |
@@ -62,28 +62,28 @@ Normal text needs 4.5:1; disabled text is exempt. Colors are never adjusted auto
 | Text | Background | Contrast | Result |
 |---|---|---|---|
 | text | bg | 15.91:1 | pass |
-| text | surface | 14.85:1 | pass |
+| text | surface | 15.00:1 | pass |
 | text | surface-raised | 15.91:1 | pass |
 | text-secondary | bg | 4.88:1 | pass |
-| text-secondary | surface | 4.56:1 | pass |
+| text-secondary | surface | 4.60:1 | pass |
 | text-secondary | surface-raised | 4.88:1 | pass |
 | text-disabled | bg | 2.17:1 | disabled (exempt) |
-| text-disabled | surface | 2.02:1 | disabled (exempt) |
+| text-disabled | surface | 2.04:1 | disabled (exempt) |
 | text-disabled | surface-raised | 2.17:1 | disabled (exempt) |
 | text-tertiary | bg | 6.48:1 | pass |
-| text-tertiary | surface | 6.05:1 | pass |
+| text-tertiary | surface | 6.11:1 | pass |
 | text-tertiary | surface-raised | 6.48:1 | pass |
 | on-primary | primary | 3.52:1 | warning |
 | on-primary | primary-hover | 3.51:1 | warning |
 | on-primary | primary-active | 4.80:1 | pass |
 | danger | bg | 5.54:1 | pass |
-| danger | surface | 5.18:1 | pass |
+| danger | surface | 5.23:1 | pass |
 | warning | bg | 5.54:1 | pass |
-| warning | surface | 5.18:1 | pass |
+| warning | surface | 5.23:1 | pass |
 | success | bg | 4.53:1 | pass |
-| success | surface | 4.23:1 | warning |
+| success | surface | 4.27:1 | warning |
 | info | bg | 7.42:1 | pass |
-| info | surface | 6.92:1 | pass |
+| info | surface | 6.99:1 | pass |
 <!-- token-contrast:end -->
 
 ## 학생 검토

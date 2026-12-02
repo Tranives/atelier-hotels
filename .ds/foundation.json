@@ -343,7 +343,7 @@
   "missingRoles": [],
   "figma": {
     "fileKey": "Ynmq1VOvQbzdeHBGMW0btS",
-    "importedAt": "2026-11-28T15:33:21.233Z",
+    "importedAt": "2026-12-02T14:08:16.834Z",
     "variables": [
       {
         "figma": "Shade 01",
@@ -533,17 +533,6 @@
         "hint": null
       },
       {
-        "figma": "Neutral 01",
-        "tier": "primitive",
-        "token": "neutral-01",
-        "applied": true,
-        "how": {
-          "ko": "계층 선언 없음 → primitive",
-          "en": "no tier declared → primitive"
-        },
-        "hint": null
-      },
-      {
         "figma": "Neutral 02",
         "tier": "primitive",
         "token": "neutral-02",
@@ -580,6 +569,17 @@
         "figma": "var(--sds-color-icon-default-default)",
         "tier": "primitive",
         "token": "var-sds-color-icon-default-default",
+        "applied": true,
+        "how": {
+          "ko": "계층 선언 없음 → primitive",
+          "en": "no tier declared → primitive"
+        },
+        "hint": null
+      },
+      {
+        "figma": "Neutral 01",
+        "tier": "primitive",
+        "token": "neutral-01",
         "applied": true,
         "how": {
           "ko": "계층 선언 없음 → primitive",
@@ -851,21 +851,6 @@
     {
       "layer": "primitive",
       "category": "COLOR",
-      "name": "neutral-01",
-      "cssVar": "--color-neutral-01",
-      "value": "#F7F7F7",
-      "hex": "#F7F7F7",
-      "ref": null,
-      "source": "declared",
-      "confidence": 1,
-      "reason": {
-        "ko": "학생 Figma의 정확한 원시 색",
-        "en": "Exact raw color from your Figma"
-      }
-    },
-    {
-      "layer": "primitive",
-      "category": "COLOR",
       "name": "neutral-02",
       "cssVar": "--color-neutral-02",
       "value": "#EBEBEB",
@@ -915,6 +900,21 @@
       "cssVar": "--color-var-sds-color-icon-default-default",
       "value": "#FFFFFF",
       "hex": "#FFFFFF",
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "학생 Figma의 정확한 원시 색",
+        "en": "Exact raw color from your Figma"
+      }
+    },
+    {
+      "layer": "primitive",
+      "category": "COLOR",
+      "name": "neutral-01",
+      "cssVar": "--color-neutral-01",
+      "value": "#FAF8F4",
+      "hex": "#FAF8F4",
       "ref": null,
       "source": "declared",
       "confidence": 1,
@@ -2278,7 +2278,7 @@
       "name": "surface",
       "cssVar": "--color-surface",
       "value": "var(--color-neutral-01)",
-      "hex": "#F7F7F7",
+      "hex": "#FAF8F4",
       "ref": "neutral-01",
       "source": "human",
       "confidence": 1,

@@ -2,7 +2,7 @@
   "$comment": "scripts/figma-tokens.mjs 가 Figma MCP 로 가져온 변수. 손으로 고치지 말고 다시 가져온다. 우리 쪽 정의는 .ds/source.json.",
   "schema_version": "1.0",
   "file_key": "Ynmq1VOvQbzdeHBGMW0btS",
-  "imported_at": "2026-11-28T15:33:21.233Z",
+  "imported_at": "2026-12-02T14:08:16.834Z",
   "nodes": [
     "245:3518",
     "238:2153",
@@ -144,13 +144,6 @@
           "figmaName": "Neutral 08"
         },
         {
-          "id": "figma-neutral-01",
-          "name": "neutral-01",
-          "type": "COLOR",
-          "value": "#F7F7F7",
-          "figmaName": "Neutral 01"
-        },
-        {
           "id": "figma-neutral-02",
           "name": "neutral-02",
           "type": "COLOR",
@@ -177,6 +170,13 @@
           "type": "COLOR",
           "value": "#FFFFFF",
           "figmaName": "var(--sds-color-icon-default-default)"
+        },
+        {
+          "id": "figma-neutral-01",
+          "name": "neutral-01",
+          "type": "COLOR",
+          "value": "#FAF8F4",
+          "figmaName": "Neutral 01"
         }
       ]
     },
@@ -720,7 +720,6 @@
     "Neutral 05": "#C2C2C2",
     "Neutral 06": "#B0B0B0",
     "Neutral 08": "#5E5E5E",
-    "Neutral 01": "#F7F7F7",
     "Neutral 02": "#EBEBEB",
     "Neutral 04": "#D3D3D3",
     "Body Copy/18pt Semibold": "Font(family: \"SF Pro\", style: Semibold, size: 18, weight: 590, lineHeight: 100, letterSpacing: 0)",
@@ -754,6 +753,7 @@
     "var(--sds-color-icon-default-default)": "#ffffff",
     "var(--sds-typography-code-size-small)": "14",
     "Corner/Medium": "12",
-    "var(--sds-size-space-600)": "24"
+    "var(--sds-size-space-600)": "24",
+    "Neutral 01": "#FAF8F4"
   }
 }

@@ -56,6 +56,10 @@ body {
   color: #FFFFFF;
   letter-spacing: 0.16em;
   text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+.page-ListingDetail__header-brand:hover {
+  opacity: 0.85;
 }
 .page-ListingDetail__header-search {
   display: flex;
@@ -66,12 +70,22 @@ body {
   padding: 8px 10px 8px 28px;
   box-shadow: 0 2px 12px rgba(0,0,0,0.12);
   gap: 20px;
+  transition: box-shadow 0.2s ease;
+}
+.page-ListingDetail__header-search:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12) !important;
 }
 .page-ListingDetail__header-search-field {
   font-size: 14px;
   color: #222222;
   font-weight: 500;
   white-space: nowrap;
+  cursor: pointer;
+  padding: 4px 8px;
+  transition: opacity 0.2s ease !important;
+}
+.page-ListingDetail__header-search-field:hover {
+  opacity: 0.55 !important;
 }
 .page-ListingDetail__header-search-divider {
   width: 1px;
@@ -87,8 +101,16 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  cursor: pointer;
+  cursor: pointer !important;
   flex-shrink: 0;
+  transition: background-color 0.2s ease, filter 0.2s ease, transform 0.15s ease !important;
+}
+.page-ListingDetail__header-search-btn:hover {
+  background-color: #D70466 !important;
+  filter: brightness(0.85) !important;
+}
+.page-ListingDetail__header-search-btn:active {
+  transform: scale(0.96) !important;
 }
 .page-ListingDetail__header-actions {
   display: flex;
@@ -101,17 +123,27 @@ body {
   color: #FFFFFF;
   font-size: 14px;
   font-weight: 500;
-  cursor: pointer;
+  cursor: pointer !important;
+  padding: 8px 12px;
+  border-radius: 20px;
+  transition: opacity 0.2s ease !important;
 }
+.page-ListingDetail__header-host-btn:hover { background-color: transparent !important; opacity: 0.55 !important; }
 .page-ListingDetail__header-icon-btn {
   background: none;
   border: none;
   color: #FFFFFF;
-  cursor: pointer;
+  cursor: pointer !important;
   padding: 8px;
-  display: flex;
+  border-radius: 50% !important;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
   align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease !important;
 }
+.page-ListingDetail__header-icon-btn:hover { background-color: rgba(255, 255, 255, 0.18) !important; opacity: 1 !important; }
 .page-ListingDetail__header-user-pill {
   display: flex;
   align-items: center;
@@ -121,9 +153,11 @@ body {
   border-radius: 999px !important;
   height: 44px;
   padding: 6px 10px 6px 14px;
-  cursor: pointer;
+  cursor: pointer !important;
   color: #FFFFFF;
+  transition: opacity 0.2s ease !important;
 }
+.page-ListingDetail__header-user-pill:hover { opacity: 0.6 !important; }
 .page-ListingDetail__header-user-avatar {
   width: 28px;
   height: 28px;
@@ -193,6 +227,10 @@ body {
   letter-spacing: 0.16em;
   text-decoration: none;
   white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+.page-ListingDetail__sticky-brand:hover {
+  opacity: 0.7;
 }
 .page-ListingDetail__sticky-search {
   display: flex;
@@ -203,12 +241,22 @@ body {
   padding: 8px 10px 8px 28px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.08);
   gap: 20px;
+  transition: box-shadow 0.2s ease;
+}
+.page-ListingDetail__sticky-search:hover {
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12) !important;
 }
 .page-ListingDetail__sticky-search-field {
   font-size: 14px;
   color: #222222;
   font-weight: 500;
   white-space: nowrap;
+  cursor: pointer;
+  padding: 4px 8px;
+  transition: opacity 0.2s ease !important;
+}
+.page-ListingDetail__sticky-search-field:hover {
+  opacity: 0.55 !important;
 }
 .page-ListingDetail__sticky-search-divider {
   width: 1px;
@@ -224,8 +272,16 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  cursor: pointer;
+  cursor: pointer !important;
   flex-shrink: 0;
+  transition: background-color 0.2s ease, filter 0.2s ease, transform 0.15s ease !important;
+}
+.page-ListingDetail__sticky-search-btn:hover {
+  background-color: #D70466 !important;
+  filter: brightness(0.85) !important;
+}
+.page-ListingDetail__sticky-search-btn:active {
+  transform: scale(0.96) !important;
 }
 .page-ListingDetail__sticky-actions {
   display: flex;
@@ -238,18 +294,26 @@ body {
   color: #141414;
   font-size: 14px;
   font-weight: 500;
-  cursor: pointer;
+  cursor: pointer !important;
   white-space: nowrap;
+  transition: opacity 0.2s ease !important;
 }
+.page-ListingDetail__sticky-host-btn:hover { background-color: transparent !important; opacity: 0.55 !important; }
 .page-ListingDetail__sticky-icon-btn {
   background: none;
   border: none;
   color: #141414;
-  cursor: pointer;
+  cursor: pointer !important;
   padding: 8px;
-  display: flex;
+  border-radius: 50% !important;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
   align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease !important;
 }
+.page-ListingDetail__sticky-icon-btn:hover { background-color: #EBEBEB !important; opacity: 1 !important; }
 .page-ListingDetail__sticky-user-pill {
   display: flex;
   align-items: center;
@@ -259,9 +323,11 @@ body {
   border-radius: 999px;
   height: 44px;
   padding: 6px 8px 6px 14px;
-  cursor: pointer;
+  cursor: pointer !important;
   color: #141414;
+  transition: opacity 0.2s ease !important;
 }
+.page-ListingDetail__sticky-user-pill:hover { opacity: 0.6 !important; }
 .page-ListingDetail__sticky-user-avatar {
   width: 30px;
   height: 30px;
@@ -376,10 +442,10 @@ body {
   font-size: 14px;
   font-weight: 500;
   color: #141414;
-  cursor: pointer;
-  transition: background 0.2s;
+  cursor: pointer !important;
+  transition: opacity 0.2s ease !important;
 }
-.page-ListingDetail__view-map-btn:hover { background: #F5F5F5; }
+.page-ListingDetail__view-map-btn:hover { opacity: 0.6 !important; }
 .page-ListingDetail__book-now-btn {
   width: 100%;
   padding: 12px;
@@ -459,11 +525,15 @@ body {
   color: #141414;
   text-decoration: underline;
   text-underline-offset: 3px;
-  cursor: pointer;
+  cursor: pointer !important;
   background: none;
   border: none;
   padding: 0;
   text-align: left;
+  transition: opacity 0.2s ease, color 0.2s ease !important;
+}
+.page-ListingDetail__overview-card-link:hover {
+  opacity: 0.55 !important;
 }
 
 /* ── Rooms Section ── */
@@ -558,6 +628,15 @@ body {
 .page-ListingDetail__room-price-unit {
   color: #5E5E5E;
 }
+.page-ListingDetail__rooms-grid + .ds-link--subtle-chevron {
+  cursor: pointer !important;
+  transition: opacity 0.2s ease !important;
+  text-decoration: none;
+}
+.page-ListingDetail__rooms-grid + .ds-link--subtle-chevron:hover {
+  opacity: 0.55 !important;
+}
+
 .page-ListingDetail__show-more {
   text-align: right;
   font-size: 14px;
@@ -633,6 +712,11 @@ body {
   font-size: 16px;
   font-weight: 500;
   color: #141414;
+  cursor: pointer !important;
+  transition: opacity 0.2s ease, color 0.2s ease !important;
+}
+.page-ListingDetail__fact-sheet-show-more a:hover {
+  opacity: 0.55 !important;
 }
 
 /* ── Design & Culture Section ── */
@@ -693,6 +777,11 @@ body {
   font-size: 15px;
   font-weight: 500;
   color: #141414;
+  cursor: pointer !important;
+  transition: opacity 0.2s ease, color 0.2s ease !important;
+}
+.page-ListingDetail__design-right-more-wrap a:hover {
+  opacity: 0.55 !important;
 }
 
 /* ── Inspiration ── */
