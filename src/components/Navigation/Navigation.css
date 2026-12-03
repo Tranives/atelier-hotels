@@ -25,7 +25,9 @@
   white-space: nowrap;
   text-decoration: none;
   cursor: pointer;
+  transition: opacity 0.2s ease;
 }
+.ds-navigation__brand:hover { opacity: 0.55; }
 
 .ds-navigation__actions {
   display: flex;
@@ -41,7 +43,9 @@
   font: var(--font-type-body-copy-14pt-semibold);
   color: var(--color-text);
   white-space: nowrap;
+  transition: opacity 0.2s ease;
 }
+.ds-navigation__host-link:hover { opacity: 0.55; }
 
 .ds-navigation__globe-btn {
   display: flex;
@@ -52,7 +56,12 @@
   padding: 0;
   cursor: pointer;
   color: var(--color-text);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
 }
+.ds-navigation__globe-btn:hover { background-color: var(--color-neutral-02); }
 
 .ds-navigation__globe {
   width: calc(var(--spacing) * 4);
@@ -69,7 +78,9 @@
   padding: calc(var(--spacing) * 1.75) calc(var(--spacing) * 2.5);
   cursor: pointer;
   height: calc(var(--spacing) * 9.5);
+  transition: opacity 0.2s ease;
 }
+.ds-navigation__user-menu:hover { opacity: 0.6; }
 
 .ds-navigation__hamburger {
   width: calc(var(--spacing) * 3.5);
@@ -110,14 +121,20 @@
   font: var(--font-type-body-copy-13pt-semibold);
   color: var(--color-text);
   white-space: nowrap;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
 }
+.ds-navigation__search-label:hover { opacity: 0.55; }
 
 .ds-navigation__search-placeholder {
   font: var(--font-type-body-copy-14pt-regular);
   font-size: var(--text-type-body-copy-13pt-semibold);
   color: var(--color-text-tertiary);
   white-space: nowrap;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
 }
+.ds-navigation__search-placeholder:hover { opacity: 0.55; }
 
 .ds-navigation__divider {
   width: var(--border-width-thin);
@@ -130,12 +147,16 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: none;
+  background: transparent !important;
   border: none;
   padding: 0;
   cursor: pointer;
   flex: none;
+  border-radius: 50% !important;
+  overflow: hidden;
+  transition: filter 0.2s ease;
 }
+.ds-navigation__search-btn:hover { filter: brightness(0.86) !important; }
 
 .ds-navigation__search-btn--lg {
   flex: none;
@@ -144,12 +165,16 @@
 /* ── Expanded Search ── */
 
 .ds-navigation--expanded-search {
-  height: calc(var(--spacing) * 15.75);
+  height: 60px !important;
+  min-height: 60px !important;
   width: 100%;
   max-width: calc(var(--spacing) * 287.75);
   border: var(--border-width-thin) solid var(--color-border-input);
   border-radius: var(--radius-full);
-  padding: 0;
+  padding: 6px 8px 6px 28px !important;
+  display: flex !important;
+  align-items: center !important;
+  box-sizing: border-box;
   gap: 0;
 }
 
@@ -157,27 +182,46 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: calc(var(--spacing) * 3.5) calc(var(--spacing) * 6);
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  padding-left: calc(var(--spacing) * 6);
+  padding-right: calc(var(--spacing) * 6);
   flex: 1;
   min-width: 0;
-  height: calc(var(--spacing) * 15.75);
+  min-height: 0 !important;
+  height: auto !important;
+  overflow: visible !important;
   box-sizing: border-box;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
 }
+.ds-navigation__search-section:hover { opacity: 0.55; }
 
 .ds-navigation__search-label-sm {
   font: var(--font-type-body-copy-12pt-semibold);
   color: var(--color-text);
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  height: auto !important;
+  max-height: none !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  line-height: 1.3 !important;
 }
 
 .ds-navigation__search-placeholder-sm {
   font: var(--font-type-body-copy-14pt-regular);
   color: var(--color-text-secondary);
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  height: auto !important;
+  max-height: none !important;
+  min-height: 0 !important;
+  overflow: visible !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  line-height: 1.3 !important;
+  margin-top: 2px !important;
 }
 
 /* ── Category Filter ── */
